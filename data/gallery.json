@@ -1,0 +1,41 @@
+{
+  "layout": "polaroid",
+  "columns": 3,
+  "sectionTitle": "Our Little Gallery of Moments",
+  "sectionSubtitle": "Every glance, quiet laugh, and twilight memory saved here just for you, Zarnish.",
+  "photos": [
+    {
+      "id": "seed-wisteria",
+      "url": "/src/assets/images/memory_wisteria_walk_1797572573645.jpg",
+      "title": "Under the Lavender Vines",
+      "caption": "Walking hand in hand when the sky turns soft violet.",
+      "description": "Even an ordinary evening feels like a scene from a fairy tale whenever I am walking beside you, Cutu.",
+      "dateLabel": "Twilight Stroll"
+    },
+    {
+      "id": "seed-stargazing",
+      "url": "/src/assets/images/memory_stargazing_picnic_1797572571259.jpg",
+      "title": "Stargazing & Warm Tea",
+      "caption": "A million stars overhead, yet you are the only light I notice.",
+      "description": "Quiet conversations, warm cups, and the kind of peace I only ever find with you.",
+      "dateLabel": "Night Sky"
+    },
+    {
+      "id": "seed-letters",
+      "url": "/src/assets/images/memory_love_letters_1797572574115.jpg",
+      "title": "Lilac Roses & Notes",
+      "caption": "Little words written from the heart and tied in ribbon.",
+      "description": "If I saved every note I wanted to write you, Zarnish, they would fill a whole library.",
+      "dateLabel": "Keepsakes"
+    },
+    {
+      "id": "seed-lake",
+      "url": "/src/assets/images/memory_moonlit_lake_1797572571664.jpg",
+      "title": "Moonlit Horizon",
+      "caption": "Calm waters reflecting all the soft colors of us.",
+      "description": "Looking forward to every quiet sunset and every bright morning still waiting for us.",
+      "dateLabel": "Forever Dusk"
+    }
+  ],
+  "updatedAt": "2026-12-18T05:46:08.635Z"
+}

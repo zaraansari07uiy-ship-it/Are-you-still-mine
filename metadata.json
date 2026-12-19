@@ -1,0 +1,6 @@
+{
+  "name": "A Little Universe for My CUTU",
+  "description": "A dreamy lavender romantic universe made for Zarnish, My CUTU — featuring an anniversary timer, secret love letter vault, and customizable photo gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

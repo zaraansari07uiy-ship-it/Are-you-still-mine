@@ -1,0 +1,610 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated user identity record (non-PII display name and locked role) linked to Firebase Auth UID.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "role": {
+          "type": "string",
+          "enum": ["owner", "zarnish"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "lastLoginAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "displayName", "role", "createdAt", "lastLoginAt"]
+    },
+    "AdminRecord": {
+      "title": "AdminRecord",
+      "description": "Authorized owner/admin UID registry record used for Firestore RBAC verification.",
+      "type": "object",
+      "properties": {
+        "email": {
+          "type": "string",
+          "format": "email",
+          "minLength": 5,
+          "maxLength": 120
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["email", "createdAt"]
+    },
+    "SpaceMember": {
+      "title": "SpaceMember",
+      "description": "Owner-approved partner account metadata record.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 60
+        },
+        "addedByUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "label", "addedByUid", "createdAt"]
+    },
+    "PartnerLock": {
+      "title": "PartnerLock",
+      "description": "Single-partner lock and live relationship join record for Zarnish Mode.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "allowedEmail": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 120
+        },
+        "status": {
+          "type": "string",
+          "enum": ["joined", "invited"]
+        },
+        "joinedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "lastLoginAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "displayName", "allowedEmail", "status", "joinedAt", "lastLoginAt"]
+    },
+    "UniverseContentDoc": {
+      "title": "UniverseContentDoc",
+      "description": "Owner-managed romantic website content (config, letter, timeline, daily surprises, coupons).",
+      "type": "object",
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": ["config", "letter", "timeline", "dailySurprises", "coupons"]
+        },
+        "payload": {
+          "type": "object"
+        },
+        "items": {
+          "type": "array"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["kind", "updatedAt"]
+    },
+    "PublicWish": {
+      "title": "PublicWish",
+      "description": "Submitted wish from Make A Wish, CUTU! — strictly owner-read or author-read for authenticated accounts.",
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "category": {
+          "type": "string",
+          "enum": ["love", "future", "date", "dream", "self", "surprise"]
+        },
+        "starTone": {
+          "type": "string",
+          "enum": ["lavender", "blush", "ivory"]
+        },
+        "status": {
+          "type": "string",
+          "enum": ["received", "granted"]
+        },
+        "authorUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "authorName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["text", "category", "starTone", "status", "authorUid", "authorName", "createdAt"]
+    },
+    "CouponRedemption": {
+      "title": "CouponRedemption",
+      "description": "Permanent single-use love coupon redemption record keyed strictly by couponId.",
+      "type": "object",
+      "properties": {
+        "couponId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "couponTitle": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "note": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 300
+        },
+        "status": {
+          "type": "string",
+          "enum": ["redeemed", "fulfilled"]
+        },
+        "redeemedByUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "redeemedByName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["couponId", "couponTitle", "note", "status", "redeemedByUid", "redeemedByName", "createdAt"]
+    },
+    "BucketItem": {
+      "title": "BucketItem",
+      "description": "Shared dream bucket list entry synchronized permanently in real time via Firestore.",
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 140
+        },
+        "category": {
+          "type": "string",
+          "enum": ["romance", "travel", "memories", "milestone", "everyday"]
+        },
+        "completed": {
+          "type": "boolean"
+        },
+        "addedBy": {
+          "type": "string",
+          "enum": ["zarnish", "owner"]
+        },
+        "completedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["title", "category", "completed", "addedBy", "createdAt", "updatedAt"]
+    },
+    "DailyPick": {
+      "title": "DailyPick",
+      "description": "Daily surprise selection persisted per Asia/Kolkata calendar date so refreshing shows the exact same surprise.",
+      "type": "object",
+      "properties": {
+        "dateKey": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 10,
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "surpriseId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "opened": {
+          "type": "boolean"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["dateKey", "surpriseId", "opened", "createdAt", "updatedAt"]
+    },
+    "SurpriseFavourite": {
+      "title": "SurpriseFavourite",
+      "description": "Saved favourite daily surprise notes persisted in Firestore across devices.",
+      "type": "object",
+      "properties": {
+        "surpriseId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "message": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["surpriseId", "title", "message", "createdAt"]
+    },
+    "MemoryItem": {
+      "title": "MemoryItem",
+      "description": "Persistent gallery photo metadata pointing to Firebase Storage or server-persisted image URLs.",
+      "type": "object",
+      "properties": {
+        "url": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 1000
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "caption": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 180
+        },
+        "description": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 500
+        },
+        "dateLabel": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 40
+        },
+        "storagePath": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 300
+        },
+        "storageProvider": {
+          "type": "string",
+          "enum": ["firebase", "server", "seed"]
+        },
+        "uploadedByUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "url",
+        "title",
+        "caption",
+        "description",
+        "storageProvider",
+        "uploadedByUid",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ActivityLog": {
+      "title": "ActivityLog",
+      "description": "Owner-only activity feed recording wishes, coupon redemptions, bucket list updates, and photo uploads.",
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": ["wish", "coupon", "bucket", "memory", "surprise", "content"]
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "actorName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["type", "summary", "actorName", "createdAt"]
+    },
+    "SecretSpacePhoto": {
+      "title": "SecretSpacePhoto",
+      "description": "Metadata for an explicitly selected photo uploaded to Firebase Storage for Our Secret Little Space.",
+      "type": "object",
+      "properties": {
+        "authorUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "authorRole": {
+          "type": "string",
+          "enum": ["zarnish", "owner"]
+        },
+        "storagePath": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 300
+        },
+        "downloadUrl": {
+          "type": "string",
+          "format": "uri",
+          "minLength": 10,
+          "maxLength": 1000
+        },
+        "caption": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 160
+        },
+        "readByOwner": {
+          "type": "boolean"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "authorUid",
+        "authorRole",
+        "storagePath",
+        "downloadUrl",
+        "caption",
+        "readByOwner",
+        "createdAt"
+      ]
+    },
+    "SecretSpaceWish": {
+      "title": "SecretSpaceWish",
+      "description": "A submitted wish inside the authenticated Secret Corner.",
+      "type": "object",
+      "properties": {
+        "authorUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 350
+        },
+        "visibility": {
+          "type": "string",
+          "enum": ["private", "shared"]
+        },
+        "starTone": {
+          "type": "string",
+          "enum": ["lavender", "blush", "ivory"]
+        },
+        "readByOwner": {
+          "type": "boolean"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "authorUid",
+        "text",
+        "visibility",
+        "starTone",
+        "readByOwner",
+        "createdAt"
+      ]
+    },
+    "SecretSpaceNote": {
+      "title": "SecretSpaceNote",
+      "description": "An intentionally sent note or reply inside the authenticated Secret Corner.",
+      "type": "object",
+      "properties": {
+        "authorUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "authorRole": {
+          "type": "string",
+          "enum": ["zarnish", "owner"]
+        },
+        "recipientUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 90
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 800
+        },
+        "readByOwner": {
+          "type": "boolean"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "authorUid",
+        "authorRole",
+        "recipientUid",
+        "title",
+        "text",
+        "readByOwner",
+        "createdAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Authenticated user profiles isolated to owner or admin."
+    },
+    "/admins/{adminUid}": {
+      "schema": { "$ref": "#/entities/AdminRecord" },
+      "description": "Owner/admin privilege records."
+    },
+    "/space_members/{memberUid}": {
+      "schema": { "$ref": "#/entities/SpaceMember" },
+      "description": "Owner-approved partner metadata records."
+    },
+    "/partner_lock/{lockId}": {
+      "schema": { "$ref": "#/entities/PartnerLock" },
+      "description": "Binds Zarnish Mode strictly to Zarnish's verified UID."
+    },
+    "/universe_content/{docId}": {
+      "schema": { "$ref": "#/entities/UniverseContentDoc" },
+      "description": "Editable public site content (config, love letter, timeline, daily surprises, coupons)."
+    },
+    "/public_wishes/{wishId}": {
+      "schema": { "$ref": "#/entities/PublicWish" },
+      "description": "Wishes submitted from Make A Wish, CUTU! — author-only or admin-only read."
+    },
+    "/coupon_redemptions/{redemptionId}": {
+      "schema": { "$ref": "#/entities/CouponRedemption" },
+      "description": "Single-use redeemed love coupon records keyed by couponId."
+    },
+    "/bucket_list/{itemId}": {
+      "schema": { "$ref": "#/entities/BucketItem" },
+      "description": "Shared dream bucket list."
+    },
+    "/daily_picks/{dateKey}": {
+      "schema": { "$ref": "#/entities/DailyPick" },
+      "description": "Daily surprise lock per Asia/Kolkata YYYY-MM-DD date."
+    },
+    "/surprise_favourites/{surpriseId}": {
+      "schema": { "$ref": "#/entities/SurpriseFavourite" },
+      "description": "Saved favourite daily surprise notes."
+    },
+    "/memories/{memoryId}": {
+      "schema": { "$ref": "#/entities/MemoryItem" },
+      "description": "Permanent synced memory gallery metadata."
+    },
+    "/activity_logs/{logId}": {
+      "schema": { "$ref": "#/entities/ActivityLog" },
+      "description": "Owner-only activity history."
+    },
+    "/secret_space_photos/{photoId}": {
+      "schema": { "$ref": "#/entities/SecretSpacePhoto" },
+      "description": "Private Secret Corner photos."
+    },
+    "/secret_space_wishes/{wishId}": {
+      "schema": { "$ref": "#/entities/SecretSpaceWish" },
+      "description": "Private Secret Corner wishes."
+    },
+    "/secret_space_notes/{noteId}": {
+      "schema": { "$ref": "#/entities/SecretSpaceNote" },
+      "description": "Private Secret Corner love notes."
+    }
+  }
+}

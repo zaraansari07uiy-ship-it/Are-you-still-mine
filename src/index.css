@@ -1,0 +1,280 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Quicksand", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  --val-ink: #44213e;
+  --val-ink-muted: #764a6c;
+  --val-rose: #ec4899;
+  --val-rose-deep: #db2777;
+  --val-blush: #fff0f6;
+  --val-lavender: #f3ecff;
+  --val-border: rgba(232, 169, 206, 0.45);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--val-ink);
+    background-color: #fff6fa;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    overflow-x: hidden;
+    background-color: #fff6fa;
+    color: var(--val-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Dreamy Pinterest Pastel Pink, Lavender & White Canvas */
+.valentine-canvas {
+  background:
+    radial-gradient(ellipse 68% 54% at 14% 12%, rgba(255, 194, 224, 0.56) 0%, transparent 66%),
+    radial-gradient(ellipse 60% 48% at 88% 18%, rgba(224, 201, 255, 0.58) 0%, transparent 64%),
+    radial-gradient(ellipse 72% 52% at 50% 82%, rgba(255, 210, 232, 0.46) 0%, transparent 68%),
+    radial-gradient(ellipse 52% 42% at 82% 86%, rgba(229, 212, 255, 0.5) 0%, transparent 64%),
+    linear-gradient(160deg, #fff8fb 0%, #fff2f8 38%, #f8f2ff 74%, #ffffff 100%);
+}
+
+/* Soft frosted white card with single-elevation rosy glow */
+.dream-card {
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(235, 184, 214, 0.48);
+  box-shadow:
+    0 22px 54px -22px rgba(190, 92, 146, 0.24),
+    0 6px 20px -10px rgba(154, 118, 216, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.love-letter-card {
+  background:
+    radial-gradient(circle at 12% 16%, rgba(255, 204, 229, 0.32), transparent 48%),
+    radial-gradient(circle at 88% 84%, rgba(225, 204, 255, 0.34), transparent 52%),
+    linear-gradient(165deg, #ffffff 0%, #fff6fa 52%, #f9f3ff 100%);
+  border: 1px solid rgba(235, 174, 209, 0.58);
+  box-shadow:
+    0 24px 60px -24px rgba(206, 78, 138, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.98);
+}
+
+/* Primary luscious rose-pink CTA */
+.yes-btn-surface {
+  background: linear-gradient(135deg, #ff7eb3 0%, #f45d9b 48%, #d962c8 100%);
+  box-shadow:
+    0 14px 30px -10px rgba(236, 72, 153, 0.52),
+    0 0 24px rgba(244, 114, 182, 0.34),
+    inset 0 1px 0 rgba(255, 255, 255, 0.48);
+}
+
+.yes-btn-surface:hover {
+  box-shadow:
+    0 18px 36px -10px rgba(219, 39, 119, 0.58),
+    0 0 32px rgba(244, 114, 182, 0.46),
+    inset 0 1px 0 rgba(255, 255, 255, 0.58);
+}
+
+/* Secondary playful NO button */
+.no-btn-surface {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(217, 166, 198, 0.65);
+  box-shadow:
+    0 10px 24px -12px rgba(132, 74, 118, 0.24),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+/* Gift reveal button */
+.gift-btn-surface {
+  background: linear-gradient(135deg, #b583f7 0%, #e774b2 55%, #f472b6 100%);
+  box-shadow:
+    0 14px 30px -10px rgba(168, 85, 247, 0.42),
+    0 0 26px rgba(236, 72, 153, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.46);
+}
+
+/* Ambient floating hearts */
+@keyframes floatHeartUp {
+  0% {
+    transform: translate3d(0, 12vh, 0) scale(0.75) rotate(-8deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: var(--max-op, 0.55);
+  }
+  52% {
+    transform: translate3d(var(--drift, 20px), -45vh, 0) scale(1.04) rotate(8deg);
+    opacity: var(--max-op, 0.55);
+  }
+  88% {
+    opacity: calc(var(--max-op, 0.55) * 0.6);
+  }
+  100% {
+    transform: translate3d(calc(var(--drift, 20px) * -0.7), -108vh, 0) scale(0.88) rotate(-10deg);
+    opacity: 0;
+  }
+}
+
+/* Twinkling soft sparkles */
+@keyframes sparkleTwinkle {
+  0%,
+  100% {
+    transform: scale(0.55) rotate(0deg);
+    opacity: 0.22;
+  }
+  50% {
+    transform: scale(1.18) rotate(24deg);
+    opacity: 0.92;
+  }
+}
+
+/* Gentle breathing float for teddy bears */
+@keyframes teddyFloat {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(-1deg);
+  }
+  50% {
+    transform: translate3d(0, -8px, 0) rotate(1.2deg);
+  }
+}
+
+/* Soft pulsing aura halo behind illustrations */
+@keyframes softAura {
+  0%,
+  100% {
+    transform: scale(0.96);
+    opacity: 0.68;
+  }
+  50% {
+    transform: scale(1.06);
+    opacity: 0.95;
+  }
+}
+
+/* Heartbeat pulse for YES button & accents */
+@keyframes gentleHeartbeat {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  16% {
+    transform: scale(1.03);
+  }
+  30% {
+    transform: scale(1);
+  }
+  44% {
+    transform: scale(1.02);
+  }
+  62% {
+    transform: scale(1);
+  }
+}
+
+/* Typing cursor blink */
+@keyframes cursorBlink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+/* Cute cheeky wobble for funny message */
+@keyframes messagePop {
+  0% {
+    transform: scale(0.88) translate3d(0, 6px, 0);
+    opacity: 0;
+  }
+  60% {
+    transform: scale(1.04) translate3d(0, -2px, 0);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1) translate3d(0, 0, 0);
+    opacity: 1;
+  }
+}
+
+/* Playful bounce for gift button */
+@keyframes giftWiggle {
+  0%,
+  80%,
+  100% {
+    transform: rotate(0deg);
+  }
+  84% {
+    transform: rotate(-3deg);
+  }
+  88% {
+    transform: rotate(3deg);
+  }
+  92% {
+    transform: rotate(-2deg);
+  }
+  96% {
+    transform: rotate(2deg);
+  }
+}
+
+.animate-float-heart {
+  animation: floatHeartUp var(--dur, 16s) ease-in-out var(--delay, 0s) infinite;
+}
+
+.animate-sparkle-twinkle {
+  animation: sparkleTwinkle var(--dur, 3.6s) ease-in-out var(--delay, 0s) infinite;
+}
+
+.animate-teddy-float {
+  animation: teddyFloat 4.4s ease-in-out infinite;
+}
+
+.animate-soft-aura {
+  animation: softAura 4.6s ease-in-out infinite;
+}
+
+.animate-gentle-heartbeat {
+  animation: gentleHeartbeat 2.8s ease-in-out infinite;
+}
+
+.animate-cursor-blink {
+  animation: cursorBlink 0.9s steps(1) infinite;
+}
+
+.animate-message-pop {
+  animation: messagePop 280ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.animate-gift-wiggle {
+  animation: giftWiggle 3.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-heart,
+  .animate-sparkle-twinkle,
+  .animate-teddy-float,
+  .animate-soft-aura,
+  .animate-gentle-heartbeat,
+  .animate-cursor-blink,
+  .animate-message-pop,
+  .animate-gift-wiggle {
+    animation: none !important;
+  }
+}

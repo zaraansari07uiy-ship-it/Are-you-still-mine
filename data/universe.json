@@ -1,0 +1,2615 @@
+{
+  "messages": {
+    "welcomeKicker": "A Fairytale Diary · For Zarnish",
+    "welcomeHeadline": "A Little Universe for My CUTU",
+    "welcomeDescription": "Welcome to your own dreamy ivory, lavender, and blush-pink diary, Zarnish—filled with handwritten love letters, glowing constellations, 365 reasons, wish stars, love coupons, and secret keepsakes made exclusively for you, mon amour.",
+    "welcomeQuote": "“Every gentle page of this fairytale belongs to you, Zarnish — pour toujours.”",
+    "loveLetterTitle": "A Love Letter Sealed in Blush & Lavender",
+    "loveLetterSalutation": "My dearest Zarnish (Ma chérie),",
+    "loveLetterParagraphs": [
+      "If I could gather every soft blush morning, gentle lavender breeze, and quiet wish in the world, I would fold them into these pages just so you could see how deeply you are cherished, mon cœur.",
+      "Every day with you feels like opening my favorite fairytale diary—tender, unhurried, and softly glowing. Thank you for being my comfort, my laughter, and My CUTU in every season.",
+      "Whenever you want a reminder of how much you mean to me, come back to these pages tucked inside your own little dream, je t’aime."
+    ],
+    "loveLetterSignature": "Forever yours, mon trésor — with all my heart",
+    "hugMessage": "Sending you the biggest hug, My CUTU. If I were there, I'd never let you go.",
+    "kissMessage": "Un bisou pour ma princesse! 😚",
+    "kissTranslation": "A sweet little kiss for my princess"
+  },
+  "dailySurprises": [
+    {
+      "id": "ds-1",
+      "title": "Morning Softness Note",
+      "note": "No matter what today brings, Zarnish, you carry a quiet light that makes everything around you softer and kinder.",
+      "compliment": "Your smile is the prettiest sunrise in our entire little universe.",
+      "frenchPhrase": "Mon amour",
+      "frenchTranslation": "My love"
+    },
+    {
+      "id": "ds-2",
+      "title": "Pocket Full of Peace",
+      "note": "Take a deep, gentle breath today, Cutu. Remember that you are deeply cherished even in the smallest, quietest hours.",
+      "compliment": "Your gentle patience and warm heart make you truly rare.",
+      "frenchPhrase": "Ma chérie",
+      "frenchTranslation": "My darling"
+    },
+    {
+      "id": "ds-3",
+      "title": "Starlight Reminder",
+      "note": "If you ever wonder how much space you hold in my thoughts, look up at the evening sky—every bright star feels like a note with your name.",
+      "compliment": "You bring effortless grace to every single moment you touch.",
+      "frenchPhrase": "Mon étoile",
+      "frenchTranslation": "My star"
+    },
+    {
+      "id": "ds-4",
+      "title": "Heartbeat Keep",
+      "note": "You do not ever have to earn love by doing anything extraordinary; simply being yourself is already more than enough.",
+      "compliment": "Your kindness reaches people in ways you never even realize.",
+      "frenchPhrase": "Mon cœur",
+      "frenchTranslation": "My heart"
+    },
+    {
+      "id": "ds-5",
+      "title": "Blossom Promise",
+      "note": "I cannot wait for all the slow walks, warm cups of tea, and sunlit conversations still waiting ahead of us.",
+      "compliment": "Every laugh of yours sounds like home to me.",
+      "frenchPhrase": "Ma princesse",
+      "frenchTranslation": "My princess"
+    },
+    {
+      "id": "ds-6",
+      "title": "Golden Dusk Note",
+      "note": "When a day feels long, remember you have someone cheering softly for your happiness in every prayer and every wish.",
+      "compliment": "Your resilience and softness together are breathtaking.",
+      "frenchPhrase": "Ma belle",
+      "frenchTranslation": "My beautiful"
+    },
+    {
+      "id": "ds-7",
+      "title": "Velvet Keepsake",
+      "note": "Some treasures are kept in jewelry boxes; my favorite treasure is simply knowing your heart and sharing life with you.",
+      "compliment": "You make ordinary Tuesday evenings feel like fairy tales.",
+      "frenchPhrase": "Mon trésor",
+      "frenchTranslation": "My treasure"
+    },
+    {
+      "id": "ds-8",
+      "title": "Sweet Whisper",
+      "note": "Your gentleness never goes unnoticed, Zarnish. Thank you for bringing such tenderness into my world.",
+      "compliment": "You are my calmest thought and my happiest hello.",
+      "frenchPhrase": "Ma douce",
+      "frenchTranslation": "My sweet"
+    },
+    {
+      "id": "ds-9",
+      "title": "Three Little Words",
+      "note": "Every version of tomorrow looks brighter when I imagine sharing the journey side by side with My CUTU.",
+      "compliment": "Your heart is pure ivory, lavender, and warm rose light.",
+      "frenchPhrase": "Je t'aime",
+      "frenchTranslation": "I love you"
+    },
+    {
+      "id": "ds-10",
+      "title": "Timeless Vow",
+      "note": "Through every milestone, countdown, and quiet celebration, my favorite place will always be right beside you.",
+      "compliment": "You are loved beyond measure today and always.",
+      "frenchPhrase": "Pour toujours",
+      "frenchTranslation": "Forever"
+    }
+  ],
+  "coupons": [
+    {
+      "id": "coupon-hugs",
+      "title": "Unlimited Warm Hugs",
+      "category": "Always Valid",
+      "description": "Redeemable anytime—morning, midnight, happy days, or tired evenings—for the longest, warmest hug with zero time limit.",
+      "promiseDetail": "Valid forever · Never expires",
+      "tone": "blush",
+      "redeemedAt": null,
+      "redeemedNote": ""
+    },
+    {
+      "id": "coupon-date",
+      "title": "Dreamy Fairytale Date Night",
+      "category": "Special Date",
+      "description": "Your choice of cozy dinner, scenic drive, dessert café, or stargazing picnic—planned completely around whatever makes Cutu smile.",
+      "promiseDetail": "Includes favorite dessert & flowers",
+      "tone": "lavender",
+      "redeemedAt": null,
+      "redeemedNote": ""
+    },
+    {
+      "id": "coupon-time",
+      "title": "Uninterrupted Quality Time",
+      "category": "Quality Time",
+      "description": "Phones down, zero distractions—just us talking, laughing, watching a favorite movie, or walking beneath the evening sky.",
+      "promiseDetail": "100% presence guaranteed",
+      "tone": "ivory",
+      "redeemedAt": null,
+      "redeemedNote": ""
+    },
+    {
+      "id": "coupon-surprise",
+      "title": "Cute Mystery Surprise",
+      "category": "Sweet Treat",
+      "description": "Redeem this for a spontaneous handwritten note, flowers, or your favorite comfort treat delivered just because you deserve it.",
+      "promiseDetail": "Signed with love, Mon amour",
+      "tone": "blush",
+      "redeemedAt": null,
+      "redeemedNote": ""
+    },
+    {
+      "id": "coupon-listen",
+      "title": "Extra Patience & Soft Listening",
+      "category": "Personal Promise",
+      "description": "Whenever a day feels overwhelming, redeem this for calm listening, gentle reassurance, and a peaceful shoulder to lean on.",
+      "promiseDetail": "With tenderness · Ma douce",
+      "tone": "lavender",
+      "redeemedAt": null,
+      "redeemedNote": ""
+    },
+    {
+      "id": "coupon-wish",
+      "title": "One Special Wish Granted",
+      "category": "Royal Privilege",
+      "description": "Pick anything sweet your heart wants—a late-night snack run, a long voice call, or a planned adventure together.",
+      "promiseDetail": "Exclusively for Ma princesse",
+      "tone": "ivory",
+      "redeemedAt": null,
+      "redeemedNote": ""
+    }
+  ],
+  "galaxyStars": [
+    {
+      "id": "star-wisteria",
+      "title": "Under the Lavender Vines",
+      "category": "photo",
+      "message": "Even an ordinary evening feels like a scene from a storybook whenever I imagine walking beside you beneath violet blossoms.",
+      "frenchPhrase": "Mon amour",
+      "frenchTranslation": "My love",
+      "photoUrl": "/src/assets/images/memory_wisteria_walk_1797572573645.jpg",
+      "constellation": "Lyra of Blush",
+      "x": 18,
+      "y": 28,
+      "tone": "lavender"
+    },
+    {
+      "id": "star-stargazing",
+      "title": "Stargazing & Warm Tea",
+      "category": "photo",
+      "message": "A million stars overhead, yet your quiet laughter is still the brightest warmth in my entire sky.",
+      "frenchPhrase": "Mon étoile",
+      "frenchTranslation": "My star",
+      "photoUrl": "/src/assets/images/memory_stargazing_picnic_1797572571259.jpg",
+      "constellation": "Lyra of Blush",
+      "x": 34,
+      "y": 20,
+      "tone": "blush"
+    },
+    {
+      "id": "star-compliment-1",
+      "title": "Your Soft Kindness",
+      "category": "compliment",
+      "message": "You carry a rare kind of grace, Zarnish—gentle in how you speak, thoughtful in how you care, and luminous in how you love.",
+      "frenchPhrase": "Ma belle",
+      "frenchTranslation": "My beautiful",
+      "constellation": "Crown of Cutu",
+      "x": 52,
+      "y": 34,
+      "tone": "ivory"
+    },
+    {
+      "id": "star-letters",
+      "title": "Lilac Roses & Notes",
+      "category": "photo",
+      "message": "If I saved every note I wanted to write to My CUTU, they would fill a sky full of paper stars.",
+      "frenchPhrase": "Ma chérie",
+      "frenchTranslation": "My darling",
+      "photoUrl": "/src/assets/images/memory_love_letters_1797572574115.jpg",
+      "constellation": "Crown of Cutu",
+      "x": 68,
+      "y": 22,
+      "tone": "blush"
+    },
+    {
+      "id": "star-note-1",
+      "title": "My Favorite Safe Harbor",
+      "category": "note",
+      "message": "With you, there is never a need to pretend or rush. Being close to your heart feels like stepping into still evening light.",
+      "frenchPhrase": "Mon cœur",
+      "frenchTranslation": "My heart",
+      "constellation": "Crown of Cutu",
+      "x": 82,
+      "y": 36,
+      "tone": "lavender"
+    },
+    {
+      "id": "star-lake",
+      "title": "Moonlit Horizon",
+      "category": "photo",
+      "message": "Calm waters reflecting ivory moons and blush twilight—a quiet promise of every peaceful year waiting for us.",
+      "frenchPhrase": "Pour toujours",
+      "frenchTranslation": "Forever",
+      "photoUrl": "/src/assets/images/memory_moonlit_lake_1797572571664.jpg",
+      "constellation": "Horizon Heart",
+      "x": 26,
+      "y": 66,
+      "tone": "ivory"
+    },
+    {
+      "id": "star-compliment-2",
+      "title": "Your Unforgettable Smile",
+      "category": "compliment",
+      "message": "One genuine smile from My CUTU turns even the heaviest afternoon into soft pink daylight.",
+      "frenchPhrase": "Ma douce",
+      "frenchTranslation": "My sweet",
+      "constellation": "Horizon Heart",
+      "x": 47,
+      "y": 72,
+      "tone": "blush"
+    },
+    {
+      "id": "star-note-2",
+      "title": "October 25th Star",
+      "category": "memory",
+      "message": "Our milestone date shines right at the heart of this constellation—marking every chapter we have lived and every dream to come.",
+      "frenchPhrase": "Je t'aime",
+      "frenchTranslation": "I love you",
+      "constellation": "Horizon Heart",
+      "x": 73,
+      "y": 68,
+      "tone": "lavender"
+    }
+  ],
+  "quizQuestions": [
+    {
+      "id": "quiz-1",
+      "question": "What is our special milestone anniversary date celebrated across this little universe?",
+      "options": [
+        "14 February 2026",
+        "25 October 2026",
+        "10 December 2026",
+        "1 January 2027"
+      ],
+      "correctIndex": 1,
+      "cuteFeedback": "Yes! 25 October 2026 — our cherished date, Mon amour."
+    },
+    {
+      "id": "quiz-2",
+      "question": "What is the sweetest affectionate nickname this whole fairytale diary is dedicated to?",
+      "options": [
+        "My CUTU",
+        "Sunshine Bear",
+        "Starlight Kid",
+        "Rosebud"
+      ],
+      "correctIndex": 0,
+      "cuteFeedback": "Of course! Everything here belongs to Zarnish, My CUTU."
+    },
+    {
+      "id": "quiz-3",
+      "question": "Which three dreamy shades weave together Zarnish’s fairytale world?",
+      "options": [
+        "Neon green & obsidian",
+        "Warm Ivory, Pastel Lavender & Blush Pink",
+        "Cobalt blue & bright orange",
+        "Charcoal gray & silver"
+      ],
+      "correctIndex": 1,
+      "cuteFeedback": "Spot on, Ma belle — 50% ivory, 25% lavender, and 25% blush pink."
+    },
+    {
+      "id": "quiz-4",
+      "question": "What does the French phrase \"Je t’aime, pour toujours\" mean?",
+      "options": [
+        "Good morning, sunshine",
+        "See you tomorrow afternoon",
+        "I love you, forever",
+        "Sweet dreams tonight"
+      ],
+      "correctIndex": 2,
+      "cuteFeedback": "Oui, mon cœur! \"Je t’aime, pour toujours\" means I love you, forever."
+    },
+    {
+      "id": "quiz-5",
+      "question": "What 6-digit secret passcode unlocks our private Secret Vault?",
+      "options": [
+        "123456",
+        "251026",
+        "102526",
+        "202625"
+      ],
+      "correctIndex": 1,
+      "cuteFeedback": "251026 — our special day tucked gently into six digits!"
+    },
+    {
+      "id": "quiz-6",
+      "question": "What is the most important promise inside A Letter From Our Future?",
+      "options": [
+        "Growing together with kindness, respect, and beautiful memories",
+        "Never drinking tea after sunset",
+        "Collecting only stamps from postcards",
+        "Always waking up at 5 AM sharp"
+      ],
+      "correctIndex": 0,
+      "cuteFeedback": "Always kindness, respect, and building a joyful life side by side."
+    }
+  ],
+  "reasons365": [
+    {
+      "id": "reason-1",
+      "number": 1,
+      "text": "The way your eyes brighten whenever you talk about something close to your heart.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-2",
+      "number": 2,
+      "text": "How effortlessly you turn an ordinary afternoon into a cherished keepsake.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-3",
+      "number": 3,
+      "text": "Your gentle voice that calms every noisy corner of my mind.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-4",
+      "number": 4,
+      "text": "The kindness you carry toward everyone around you without ever expecting praise.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-5",
+      "number": 5,
+      "text": "The way you laugh softly right before a sweet joke finishes.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-6",
+      "number": 6,
+      "text": "How safe, understood, and at home I feel whenever I am talking with you, Zarnish.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-7",
+      "number": 7,
+      "text": "Your graceful patience even on days when everything feels busy.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-8",
+      "number": 8,
+      "text": "The warmth in how you care about the smallest details in the people you love.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-9",
+      "number": 9,
+      "text": "How every message from My CUTU feels like opening a sunlit window.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-10",
+      "number": 10,
+      "text": "The way your smile lingers in my thoughts long after we say goodnight.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-11",
+      "number": 11,
+      "text": "Your quiet strength whenever life asks a little more of you.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-12",
+      "number": 12,
+      "text": "How naturally you bring softness and peace into every conversation.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-13",
+      "number": 13,
+      "text": "The sincerity behind every sweet wish you speak.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-14",
+      "number": 14,
+      "text": "The adorable way you get excited over little surprises and thoughtful gestures.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-15",
+      "number": 15,
+      "text": "How you remind me to slow down and notice the gentle beauty in small moments.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-16",
+      "number": 16,
+      "text": "Your loyal, steady heart that makes trust feel effortless.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-17",
+      "number": 17,
+      "text": "The way you listen with full attention and genuine empathy.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-18",
+      "number": 18,
+      "text": "How every dream about the future looks warmer because you are in it.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-19",
+      "number": 19,
+      "text": "Your soft elegance—never loud, always unforgettable.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-20",
+      "number": 20,
+      "text": "The joy of sharing inside jokes that belong only to the two of us.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-21",
+      "number": 21,
+      "text": "How proud I feel simply knowing you and watching you shine.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-22",
+      "number": 22,
+      "text": "Your tenderness when someone you care about is having a heavy day.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-23",
+      "number": 23,
+      "text": "The way your presence makes silence feel comfortable instead of empty.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-24",
+      "number": 24,
+      "text": "How thoughtfully you remember tiny details others would overlook.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-25",
+      "number": 25,
+      "text": "Because loving you feels peaceful, honest, and deeply right.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-26",
+      "number": 26,
+      "text": "Because of the soft warmth of your smile on quiet mornings — a blessing I thank Allah for every day.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-27",
+      "number": 27,
+      "text": "I adore the soft warmth of your smile on quiet mornings — a blessing I thank Allah for every day.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-28",
+      "number": 28,
+      "text": "My heart smiles at the soft warmth of your smile on quiet mornings — a blessing I thank Allah for every day.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-29",
+      "number": 29,
+      "text": "I cherish the soft warmth of your smile on quiet mornings — a blessing I thank Allah for every day.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-30",
+      "number": 30,
+      "text": "I fall a little deeper for the soft warmth of your smile on quiet mornings — a blessing I thank Allah for every day.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-31",
+      "number": 31,
+      "text": "I am endlessly grateful for the soft warmth of your smile on quiet mornings — a blessing I thank Allah for every day.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-32",
+      "number": 32,
+      "text": "Nothing compares to the soft warmth of your smile on quiet mornings — a blessing I thank Allah for every day.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-33",
+      "number": 33,
+      "text": "Every day I notice the soft warmth of your smile on quiet mornings — a blessing I thank Allah for every day.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-34",
+      "number": 34,
+      "text": "I love the soft warmth of your smile on quiet mornings — a blessing I thank Allah for every day.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-35",
+      "number": 35,
+      "text": "I treasure the soft warmth of your smile on quiet mornings — a blessing I thank Allah for every day.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-36",
+      "number": 36,
+      "text": "There is pure magic in the soft warmth of your smile on quiet mornings — a blessing I thank Allah for every day.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-37",
+      "number": 37,
+      "text": "My favorite comfort is the soft warmth of your smile on quiet mornings — a blessing I thank Allah for every day.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-38",
+      "number": 38,
+      "text": "You shine brightest in the soft warmth of your smile on quiet mornings — a blessing I thank Allah for every day.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-39",
+      "number": 39,
+      "text": "I keep forever in mind the soft warmth of your smile on quiet mornings — a blessing I thank Allah for every day.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-40",
+      "number": 40,
+      "text": "So much beauty lives in the soft warmth of your smile on quiet mornings — a blessing I thank Allah for every day.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-41",
+      "number": 41,
+      "text": "Because of how tenderly you say hello like you truly missed me — a blessing I thank Allah for every day.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-42",
+      "number": 42,
+      "text": "I adore how tenderly you say hello like you truly missed me — a blessing I thank Allah for every day.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-43",
+      "number": 43,
+      "text": "My heart smiles at how tenderly you say hello like you truly missed me — a blessing I thank Allah for every day.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-44",
+      "number": 44,
+      "text": "I cherish how tenderly you say hello like you truly missed me — a blessing I thank Allah for every day.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-45",
+      "number": 45,
+      "text": "I fall a little deeper for how tenderly you say hello like you truly missed me — a blessing I thank Allah for every day.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-46",
+      "number": 46,
+      "text": "I am endlessly grateful for how tenderly you say hello like you truly missed me — a blessing I thank Allah for every day.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-47",
+      "number": 47,
+      "text": "Nothing compares to how tenderly you say hello like you truly missed me — a blessing I thank Allah for every day.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-48",
+      "number": 48,
+      "text": "Every day I notice how tenderly you say hello like you truly missed me — a blessing I thank Allah for every day.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-49",
+      "number": 49,
+      "text": "I love how tenderly you say hello like you truly missed me — a blessing I thank Allah for every day.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-50",
+      "number": 50,
+      "text": "I treasure how tenderly you say hello like you truly missed me — a blessing I thank Allah for every day.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-51",
+      "number": 51,
+      "text": "There is pure magic in how tenderly you say hello like you truly missed me — a blessing I thank Allah for every day.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-52",
+      "number": 52,
+      "text": "My favorite comfort is how tenderly you say hello like you truly missed me — a blessing I thank Allah for every day.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-53",
+      "number": 53,
+      "text": "You shine brightest in how tenderly you say hello like you truly missed me — a blessing I thank Allah for every day.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-54",
+      "number": 54,
+      "text": "I keep forever in mind how tenderly you say hello like you truly missed me — a blessing I thank Allah for every day.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-55",
+      "number": 55,
+      "text": "So much beauty lives in how tenderly you say hello like you truly missed me — a blessing I thank Allah for every day.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-56",
+      "number": 56,
+      "text": "Because of the way you care for your loved ones with sincere devotion — my favorite part of this fairytale.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-57",
+      "number": 57,
+      "text": "I adore the way you care for your loved ones with sincere devotion — my favorite part of this fairytale.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-58",
+      "number": 58,
+      "text": "My heart smiles at the way you care for your loved ones with sincere devotion — my favorite part of this fairytale.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-59",
+      "number": 59,
+      "text": "I cherish the way you care for your loved ones with sincere devotion — my favorite part of this fairytale.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-60",
+      "number": 60,
+      "text": "I fall a little deeper for the way you care for your loved ones with sincere devotion — my favorite part of this fairytale.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-61",
+      "number": 61,
+      "text": "I am endlessly grateful for the way you care for your loved ones with sincere devotion — my favorite part of this fairytale.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-62",
+      "number": 62,
+      "text": "Nothing compares to the way you care for your loved ones with sincere devotion — my favorite part of this fairytale.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-63",
+      "number": 63,
+      "text": "Every day I notice the way you care for your loved ones with sincere devotion — my favorite part of this fairytale.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-64",
+      "number": 64,
+      "text": "I love the way you care for your loved ones with sincere devotion — my favorite part of this fairytale.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-65",
+      "number": 65,
+      "text": "I treasure the way you care for your loved ones with sincere devotion — my favorite part of this fairytale.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-66",
+      "number": 66,
+      "text": "There is pure magic in the way you care for your loved ones with sincere devotion — my favorite part of this fairytale.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-67",
+      "number": 67,
+      "text": "My favorite comfort is the way you care for your loved ones with sincere devotion — my favorite part of this fairytale.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-68",
+      "number": 68,
+      "text": "You shine brightest in the way you care for your loved ones with sincere devotion — my favorite part of this fairytale.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-69",
+      "number": 69,
+      "text": "I keep forever in mind the way you care for your loved ones with sincere devotion — my favorite part of this fairytale.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-70",
+      "number": 70,
+      "text": "So much beauty lives in the way you care for your loved ones with sincere devotion — my favorite part of this fairytale.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-71",
+      "number": 71,
+      "text": "Because of your thoughtful heart that notices when someone needs comfort — my favorite part of this fairytale.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-72",
+      "number": 72,
+      "text": "I adore your thoughtful heart that notices when someone needs comfort — my favorite part of this fairytale.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-73",
+      "number": 73,
+      "text": "My heart smiles at your thoughtful heart that notices when someone needs comfort — my favorite part of this fairytale.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-74",
+      "number": 74,
+      "text": "I cherish your thoughtful heart that notices when someone needs comfort — my favorite part of this fairytale.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-75",
+      "number": 75,
+      "text": "I fall a little deeper for your thoughtful heart that notices when someone needs comfort — my favorite part of this fairytale.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-76",
+      "number": 76,
+      "text": "I am endlessly grateful for your thoughtful heart that notices when someone needs comfort — my favorite part of this fairytale.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-77",
+      "number": 77,
+      "text": "Nothing compares to your thoughtful heart that notices when someone needs comfort — my favorite part of this fairytale.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-78",
+      "number": 78,
+      "text": "Every day I notice your thoughtful heart that notices when someone needs comfort — my favorite part of this fairytale.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-79",
+      "number": 79,
+      "text": "I love your thoughtful heart that notices when someone needs comfort — my favorite part of this fairytale.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-80",
+      "number": 80,
+      "text": "I treasure your thoughtful heart that notices when someone needs comfort — my favorite part of this fairytale.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-81",
+      "number": 81,
+      "text": "There is pure magic in your thoughtful heart that notices when someone needs comfort — my favorite part of this fairytale.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-82",
+      "number": 82,
+      "text": "My favorite comfort is your thoughtful heart that notices when someone needs comfort — my favorite part of this fairytale.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-83",
+      "number": 83,
+      "text": "You shine brightest in your thoughtful heart that notices when someone needs comfort — my favorite part of this fairytale.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-84",
+      "number": 84,
+      "text": "I keep forever in mind your thoughtful heart that notices when someone needs comfort — my favorite part of this fairytale.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-85",
+      "number": 85,
+      "text": "So much beauty lives in your thoughtful heart that notices when someone needs comfort — my favorite part of this fairytale.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-86",
+      "number": 86,
+      "text": "Because of the calm light you bring into my busiest evenings, My CUTU.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-87",
+      "number": 87,
+      "text": "I adore the calm light you bring into my busiest evenings, My CUTU.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-88",
+      "number": 88,
+      "text": "My heart smiles at the calm light you bring into my busiest evenings, My CUTU.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-89",
+      "number": 89,
+      "text": "I cherish the calm light you bring into my busiest evenings, My CUTU.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-90",
+      "number": 90,
+      "text": "I fall a little deeper for the calm light you bring into my busiest evenings, My CUTU.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-91",
+      "number": 91,
+      "text": "I am endlessly grateful for the calm light you bring into my busiest evenings, My CUTU.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-92",
+      "number": 92,
+      "text": "Nothing compares to the calm light you bring into my busiest evenings, My CUTU.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-93",
+      "number": 93,
+      "text": "Every day I notice the calm light you bring into my busiest evenings, My CUTU.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-94",
+      "number": 94,
+      "text": "I love the calm light you bring into my busiest evenings, My CUTU.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-95",
+      "number": 95,
+      "text": "I treasure the calm light you bring into my busiest evenings, My CUTU.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-96",
+      "number": 96,
+      "text": "There is pure magic in the calm light you bring into my busiest evenings, My CUTU.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-97",
+      "number": 97,
+      "text": "My favorite comfort is the calm light you bring into my busiest evenings, My CUTU.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-98",
+      "number": 98,
+      "text": "You shine brightest in the calm light you bring into my busiest evenings, My CUTU.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-99",
+      "number": 99,
+      "text": "I keep forever in mind the calm light you bring into my busiest evenings, My CUTU.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-100",
+      "number": 100,
+      "text": "So much beauty lives in the calm light you bring into my busiest evenings, My CUTU.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-101",
+      "number": 101,
+      "text": "Because of your expressive eyes that tell whole stories without a single word, My CUTU.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-102",
+      "number": 102,
+      "text": "I adore your expressive eyes that tell whole stories without a single word, My CUTU.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-103",
+      "number": 103,
+      "text": "My heart smiles at your expressive eyes that tell whole stories without a single word, My CUTU.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-104",
+      "number": 104,
+      "text": "I cherish your expressive eyes that tell whole stories without a single word, My CUTU.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-105",
+      "number": 105,
+      "text": "I fall a little deeper for your expressive eyes that tell whole stories without a single word, My CUTU.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-106",
+      "number": 106,
+      "text": "I am endlessly grateful for your expressive eyes that tell whole stories without a single word, My CUTU.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-107",
+      "number": 107,
+      "text": "Nothing compares to your expressive eyes that tell whole stories without a single word, My CUTU.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-108",
+      "number": 108,
+      "text": "Every day I notice your expressive eyes that tell whole stories without a single word, My CUTU.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-109",
+      "number": 109,
+      "text": "I love your expressive eyes that tell whole stories without a single word, My CUTU.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-110",
+      "number": 110,
+      "text": "I treasure your expressive eyes that tell whole stories without a single word, My CUTU.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-111",
+      "number": 111,
+      "text": "There is pure magic in your expressive eyes that tell whole stories without a single word, My CUTU.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-112",
+      "number": 112,
+      "text": "My favorite comfort is your expressive eyes that tell whole stories without a single word, My CUTU.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-113",
+      "number": 113,
+      "text": "You shine brightest in your expressive eyes that tell whole stories without a single word, My CUTU.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-114",
+      "number": 114,
+      "text": "I keep forever in mind your expressive eyes that tell whole stories without a single word, My CUTU.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-115",
+      "number": 115,
+      "text": "So much beauty lives in your expressive eyes that tell whole stories without a single word, My CUTU.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-116",
+      "number": 116,
+      "text": "Because of the sweet way you celebrate tiny everyday victories more than words on cream paper could ever hold.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-117",
+      "number": 117,
+      "text": "I adore the sweet way you celebrate tiny everyday victories more than words on cream paper could ever hold.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-118",
+      "number": 118,
+      "text": "My heart smiles at the sweet way you celebrate tiny everyday victories more than words on cream paper could ever hold.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-119",
+      "number": 119,
+      "text": "I cherish the sweet way you celebrate tiny everyday victories more than words on cream paper could ever hold.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-120",
+      "number": 120,
+      "text": "I fall a little deeper for the sweet way you celebrate tiny everyday victories more than words on cream paper could ever hold.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-121",
+      "number": 121,
+      "text": "I am endlessly grateful for the sweet way you celebrate tiny everyday victories more than words on cream paper could ever hold.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-122",
+      "number": 122,
+      "text": "Nothing compares to the sweet way you celebrate tiny everyday victories more than words on cream paper could ever hold.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-123",
+      "number": 123,
+      "text": "Every day I notice the sweet way you celebrate tiny everyday victories more than words on cream paper could ever hold.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-124",
+      "number": 124,
+      "text": "I love the sweet way you celebrate tiny everyday victories more than words on cream paper could ever hold.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-125",
+      "number": 125,
+      "text": "I treasure the sweet way you celebrate tiny everyday victories more than words on cream paper could ever hold.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-126",
+      "number": 126,
+      "text": "There is pure magic in the sweet way you celebrate tiny everyday victories more than words on cream paper could ever hold.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-127",
+      "number": 127,
+      "text": "My favorite comfort is the sweet way you celebrate tiny everyday victories more than words on cream paper could ever hold.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-128",
+      "number": 128,
+      "text": "You shine brightest in the sweet way you celebrate tiny everyday victories more than words on cream paper could ever hold.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-129",
+      "number": 129,
+      "text": "I keep forever in mind the sweet way you celebrate tiny everyday victories more than words on cream paper could ever hold.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-130",
+      "number": 130,
+      "text": "So much beauty lives in the sweet way you celebrate tiny everyday victories more than words on cream paper could ever hold.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-131",
+      "number": 131,
+      "text": "Because of your gentle sense of humor that lifts my spirit right away more than words on cream paper could ever hold.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-132",
+      "number": 132,
+      "text": "I adore your gentle sense of humor that lifts my spirit right away more than words on cream paper could ever hold.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-133",
+      "number": 133,
+      "text": "My heart smiles at your gentle sense of humor that lifts my spirit right away more than words on cream paper could ever hold.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-134",
+      "number": 134,
+      "text": "I cherish your gentle sense of humor that lifts my spirit right away more than words on cream paper could ever hold.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-135",
+      "number": 135,
+      "text": "I fall a little deeper for your gentle sense of humor that lifts my spirit right away more than words on cream paper could ever hold.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-136",
+      "number": 136,
+      "text": "I am endlessly grateful for your gentle sense of humor that lifts my spirit right away more than words on cream paper could ever hold.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-137",
+      "number": 137,
+      "text": "Nothing compares to your gentle sense of humor that lifts my spirit right away more than words on cream paper could ever hold.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-138",
+      "number": 138,
+      "text": "Every day I notice your gentle sense of humor that lifts my spirit right away more than words on cream paper could ever hold.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-139",
+      "number": 139,
+      "text": "I love your gentle sense of humor that lifts my spirit right away more than words on cream paper could ever hold.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-140",
+      "number": 140,
+      "text": "I treasure your gentle sense of humor that lifts my spirit right away more than words on cream paper could ever hold.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-141",
+      "number": 141,
+      "text": "There is pure magic in your gentle sense of humor that lifts my spirit right away more than words on cream paper could ever hold.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-142",
+      "number": 142,
+      "text": "My favorite comfort is your gentle sense of humor that lifts my spirit right away more than words on cream paper could ever hold.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-143",
+      "number": 143,
+      "text": "You shine brightest in your gentle sense of humor that lifts my spirit right away more than words on cream paper could ever hold.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-144",
+      "number": 144,
+      "text": "I keep forever in mind your gentle sense of humor that lifts my spirit right away more than words on cream paper could ever hold.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-145",
+      "number": 145,
+      "text": "So much beauty lives in your gentle sense of humor that lifts my spirit right away more than words on cream paper could ever hold.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-146",
+      "number": 146,
+      "text": "Because of how beautifully you balance kindness and quiet confidence in every season still ahead of us.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-147",
+      "number": 147,
+      "text": "I adore how beautifully you balance kindness and quiet confidence in every season still ahead of us.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-148",
+      "number": 148,
+      "text": "My heart smiles at how beautifully you balance kindness and quiet confidence in every season still ahead of us.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-149",
+      "number": 149,
+      "text": "I cherish how beautifully you balance kindness and quiet confidence in every season still ahead of us.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-150",
+      "number": 150,
+      "text": "I fall a little deeper for how beautifully you balance kindness and quiet confidence in every season still ahead of us.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-151",
+      "number": 151,
+      "text": "I am endlessly grateful for how beautifully you balance kindness and quiet confidence in every season still ahead of us.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-152",
+      "number": 152,
+      "text": "Nothing compares to how beautifully you balance kindness and quiet confidence in every season still ahead of us.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-153",
+      "number": 153,
+      "text": "Every day I notice how beautifully you balance kindness and quiet confidence in every season still ahead of us.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-154",
+      "number": 154,
+      "text": "I love how beautifully you balance kindness and quiet confidence in every season still ahead of us.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-155",
+      "number": 155,
+      "text": "I treasure how beautifully you balance kindness and quiet confidence in every season still ahead of us.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-156",
+      "number": 156,
+      "text": "There is pure magic in how beautifully you balance kindness and quiet confidence in every season still ahead of us.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-157",
+      "number": 157,
+      "text": "My favorite comfort is how beautifully you balance kindness and quiet confidence in every season still ahead of us.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-158",
+      "number": 158,
+      "text": "You shine brightest in how beautifully you balance kindness and quiet confidence in every season still ahead of us.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-159",
+      "number": 159,
+      "text": "I keep forever in mind how beautifully you balance kindness and quiet confidence in every season still ahead of us.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-160",
+      "number": 160,
+      "text": "So much beauty lives in how beautifully you balance kindness and quiet confidence in every season still ahead of us.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-161",
+      "number": 161,
+      "text": "Because of the honesty you bring to every promise and conversation in every season still ahead of us.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-162",
+      "number": 162,
+      "text": "I adore the honesty you bring to every promise and conversation in every season still ahead of us.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-163",
+      "number": 163,
+      "text": "My heart smiles at the honesty you bring to every promise and conversation in every season still ahead of us.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-164",
+      "number": 164,
+      "text": "I cherish the honesty you bring to every promise and conversation in every season still ahead of us.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-165",
+      "number": 165,
+      "text": "I fall a little deeper for the honesty you bring to every promise and conversation in every season still ahead of us.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-166",
+      "number": 166,
+      "text": "I am endlessly grateful for the honesty you bring to every promise and conversation in every season still ahead of us.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-167",
+      "number": 167,
+      "text": "Nothing compares to the honesty you bring to every promise and conversation in every season still ahead of us.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-168",
+      "number": 168,
+      "text": "Every day I notice the honesty you bring to every promise and conversation in every season still ahead of us.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-169",
+      "number": 169,
+      "text": "I love the honesty you bring to every promise and conversation in every season still ahead of us.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-170",
+      "number": 170,
+      "text": "I treasure the honesty you bring to every promise and conversation in every season still ahead of us.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-171",
+      "number": 171,
+      "text": "There is pure magic in the honesty you bring to every promise and conversation in every season still ahead of us.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-172",
+      "number": 172,
+      "text": "My favorite comfort is the honesty you bring to every promise and conversation in every season still ahead of us.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-173",
+      "number": 173,
+      "text": "You shine brightest in the honesty you bring to every promise and conversation in every season still ahead of us.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-174",
+      "number": 174,
+      "text": "I keep forever in mind the honesty you bring to every promise and conversation in every season still ahead of us.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-175",
+      "number": 175,
+      "text": "So much beauty lives in the honesty you bring to every promise and conversation in every season still ahead of us.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-176",
+      "number": 176,
+      "text": "Because of your soft encouragement whenever I am chasing a difficult goal and how deeply it warms my heart.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-177",
+      "number": 177,
+      "text": "I adore your soft encouragement whenever I am chasing a difficult goal and how deeply it warms my heart.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-178",
+      "number": 178,
+      "text": "My heart smiles at your soft encouragement whenever I am chasing a difficult goal and how deeply it warms my heart.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-179",
+      "number": 179,
+      "text": "I cherish your soft encouragement whenever I am chasing a difficult goal and how deeply it warms my heart.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-180",
+      "number": 180,
+      "text": "I fall a little deeper for your soft encouragement whenever I am chasing a difficult goal and how deeply it warms my heart.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-181",
+      "number": 181,
+      "text": "I am endlessly grateful for your soft encouragement whenever I am chasing a difficult goal and how deeply it warms my heart.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-182",
+      "number": 182,
+      "text": "Nothing compares to your soft encouragement whenever I am chasing a difficult goal and how deeply it warms my heart.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-183",
+      "number": 183,
+      "text": "Every day I notice your soft encouragement whenever I am chasing a difficult goal and how deeply it warms my heart.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-184",
+      "number": 184,
+      "text": "I love your soft encouragement whenever I am chasing a difficult goal and how deeply it warms my heart.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-185",
+      "number": 185,
+      "text": "I treasure your soft encouragement whenever I am chasing a difficult goal and how deeply it warms my heart.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-186",
+      "number": 186,
+      "text": "There is pure magic in your soft encouragement whenever I am chasing a difficult goal and how deeply it warms my heart.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-187",
+      "number": 187,
+      "text": "My favorite comfort is your soft encouragement whenever I am chasing a difficult goal and how deeply it warms my heart.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-188",
+      "number": 188,
+      "text": "You shine brightest in your soft encouragement whenever I am chasing a difficult goal and how deeply it warms my heart.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-189",
+      "number": 189,
+      "text": "I keep forever in mind your soft encouragement whenever I am chasing a difficult goal and how deeply it warms my heart.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-190",
+      "number": 190,
+      "text": "So much beauty lives in your soft encouragement whenever I am chasing a difficult goal and how deeply it warms my heart.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-191",
+      "number": 191,
+      "text": "Because of the effortless grace with which you carry yourself every day and how deeply it warms my heart.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-192",
+      "number": 192,
+      "text": "I adore the effortless grace with which you carry yourself every day and how deeply it warms my heart.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-193",
+      "number": 193,
+      "text": "My heart smiles at the effortless grace with which you carry yourself every day and how deeply it warms my heart.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-194",
+      "number": 194,
+      "text": "I cherish the effortless grace with which you carry yourself every day and how deeply it warms my heart.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-195",
+      "number": 195,
+      "text": "I fall a little deeper for the effortless grace with which you carry yourself every day and how deeply it warms my heart.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-196",
+      "number": 196,
+      "text": "I am endlessly grateful for the effortless grace with which you carry yourself every day and how deeply it warms my heart.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-197",
+      "number": 197,
+      "text": "Nothing compares to the effortless grace with which you carry yourself every day and how deeply it warms my heart.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-198",
+      "number": 198,
+      "text": "Every day I notice the effortless grace with which you carry yourself every day and how deeply it warms my heart.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-199",
+      "number": 199,
+      "text": "I love the effortless grace with which you carry yourself every day and how deeply it warms my heart.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-200",
+      "number": 200,
+      "text": "I treasure the effortless grace with which you carry yourself every day and how deeply it warms my heart.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-201",
+      "number": 201,
+      "text": "There is pure magic in the effortless grace with which you carry yourself every day and how deeply it warms my heart.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-202",
+      "number": 202,
+      "text": "My favorite comfort is the effortless grace with which you carry yourself every day and how deeply it warms my heart.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-203",
+      "number": 203,
+      "text": "You shine brightest in the effortless grace with which you carry yourself every day and how deeply it warms my heart.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-204",
+      "number": 204,
+      "text": "I keep forever in mind the effortless grace with which you carry yourself every day and how deeply it warms my heart.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-205",
+      "number": 205,
+      "text": "So much beauty lives in the effortless grace with which you carry yourself every day and how deeply it warms my heart.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-206",
+      "number": 206,
+      "text": "Because of how listening to your voice feels like resting beneath lavender skies with a sweetness that never fades.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-207",
+      "number": 207,
+      "text": "I adore how listening to your voice feels like resting beneath lavender skies with a sweetness that never fades.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-208",
+      "number": 208,
+      "text": "My heart smiles at how listening to your voice feels like resting beneath lavender skies with a sweetness that never fades.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-209",
+      "number": 209,
+      "text": "I cherish how listening to your voice feels like resting beneath lavender skies with a sweetness that never fades.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-210",
+      "number": 210,
+      "text": "I fall a little deeper for how listening to your voice feels like resting beneath lavender skies with a sweetness that never fades.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-211",
+      "number": 211,
+      "text": "I am endlessly grateful for how listening to your voice feels like resting beneath lavender skies with a sweetness that never fades.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-212",
+      "number": 212,
+      "text": "Nothing compares to how listening to your voice feels like resting beneath lavender skies with a sweetness that never fades.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-213",
+      "number": 213,
+      "text": "Every day I notice how listening to your voice feels like resting beneath lavender skies with a sweetness that never fades.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-214",
+      "number": 214,
+      "text": "I love how listening to your voice feels like resting beneath lavender skies with a sweetness that never fades.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-215",
+      "number": 215,
+      "text": "I treasure how listening to your voice feels like resting beneath lavender skies with a sweetness that never fades.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-216",
+      "number": 216,
+      "text": "There is pure magic in how listening to your voice feels like resting beneath lavender skies with a sweetness that never fades.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-217",
+      "number": 217,
+      "text": "My favorite comfort is how listening to your voice feels like resting beneath lavender skies with a sweetness that never fades.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-218",
+      "number": 218,
+      "text": "You shine brightest in how listening to your voice feels like resting beneath lavender skies with a sweetness that never fades.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-219",
+      "number": 219,
+      "text": "I keep forever in mind how listening to your voice feels like resting beneath lavender skies with a sweetness that never fades.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-220",
+      "number": 220,
+      "text": "So much beauty lives in how listening to your voice feels like resting beneath lavender skies with a sweetness that never fades.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-221",
+      "number": 221,
+      "text": "Because of the joyful sparkle you have when you talk about your favorite things with a sweetness that never fades.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-222",
+      "number": 222,
+      "text": "I adore the joyful sparkle you have when you talk about your favorite things with a sweetness that never fades.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-223",
+      "number": 223,
+      "text": "My heart smiles at the joyful sparkle you have when you talk about your favorite things with a sweetness that never fades.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-224",
+      "number": 224,
+      "text": "I cherish the joyful sparkle you have when you talk about your favorite things with a sweetness that never fades.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-225",
+      "number": 225,
+      "text": "I fall a little deeper for the joyful sparkle you have when you talk about your favorite things with a sweetness that never fades.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-226",
+      "number": 226,
+      "text": "I am endlessly grateful for the joyful sparkle you have when you talk about your favorite things with a sweetness that never fades.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-227",
+      "number": 227,
+      "text": "Nothing compares to the joyful sparkle you have when you talk about your favorite things with a sweetness that never fades.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-228",
+      "number": 228,
+      "text": "Every day I notice the joyful sparkle you have when you talk about your favorite things with a sweetness that never fades.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-229",
+      "number": 229,
+      "text": "I love the joyful sparkle you have when you talk about your favorite things with a sweetness that never fades.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-230",
+      "number": 230,
+      "text": "I treasure the joyful sparkle you have when you talk about your favorite things with a sweetness that never fades.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-231",
+      "number": 231,
+      "text": "There is pure magic in the joyful sparkle you have when you talk about your favorite things with a sweetness that never fades.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-232",
+      "number": 232,
+      "text": "My favorite comfort is the joyful sparkle you have when you talk about your favorite things with a sweetness that never fades.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-233",
+      "number": 233,
+      "text": "You shine brightest in the joyful sparkle you have when you talk about your favorite things with a sweetness that never fades.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-234",
+      "number": 234,
+      "text": "I keep forever in mind the joyful sparkle you have when you talk about your favorite things with a sweetness that never fades.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-235",
+      "number": 235,
+      "text": "So much beauty lives in the joyful sparkle you have when you talk about your favorite things with a sweetness that never fades.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-236",
+      "number": 236,
+      "text": "Because of your willingness to grow together with patience and respect, ma princesse.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-237",
+      "number": 237,
+      "text": "I adore your willingness to grow together with patience and respect, ma princesse.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-238",
+      "number": 238,
+      "text": "My heart smiles at your willingness to grow together with patience and respect, ma princesse.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-239",
+      "number": 239,
+      "text": "I cherish your willingness to grow together with patience and respect, ma princesse.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-240",
+      "number": 240,
+      "text": "I fall a little deeper for your willingness to grow together with patience and respect, ma princesse.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-241",
+      "number": 241,
+      "text": "I am endlessly grateful for your willingness to grow together with patience and respect, ma princesse.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-242",
+      "number": 242,
+      "text": "Nothing compares to your willingness to grow together with patience and respect, ma princesse.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-243",
+      "number": 243,
+      "text": "Every day I notice your willingness to grow together with patience and respect, ma princesse.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-244",
+      "number": 244,
+      "text": "I love your willingness to grow together with patience and respect, ma princesse.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-245",
+      "number": 245,
+      "text": "I treasure your willingness to grow together with patience and respect, ma princesse.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-246",
+      "number": 246,
+      "text": "There is pure magic in your willingness to grow together with patience and respect, ma princesse.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-247",
+      "number": 247,
+      "text": "My favorite comfort is your willingness to grow together with patience and respect, ma princesse.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-248",
+      "number": 248,
+      "text": "You shine brightest in your willingness to grow together with patience and respect, ma princesse.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-249",
+      "number": 249,
+      "text": "I keep forever in mind your willingness to grow together with patience and respect, ma princesse.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-250",
+      "number": 250,
+      "text": "So much beauty lives in your willingness to grow together with patience and respect, ma princesse.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-251",
+      "number": 251,
+      "text": "Because of the delicate care you put into making memories meaningful, ma princesse.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-252",
+      "number": 252,
+      "text": "I adore the delicate care you put into making memories meaningful, ma princesse.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-253",
+      "number": 253,
+      "text": "My heart smiles at the delicate care you put into making memories meaningful, ma princesse.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-254",
+      "number": 254,
+      "text": "I cherish the delicate care you put into making memories meaningful, ma princesse.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-255",
+      "number": 255,
+      "text": "I fall a little deeper for the delicate care you put into making memories meaningful, ma princesse.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-256",
+      "number": 256,
+      "text": "I am endlessly grateful for the delicate care you put into making memories meaningful, ma princesse.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-257",
+      "number": 257,
+      "text": "Nothing compares to the delicate care you put into making memories meaningful, ma princesse.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-258",
+      "number": 258,
+      "text": "Every day I notice the delicate care you put into making memories meaningful, ma princesse.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-259",
+      "number": 259,
+      "text": "I love the delicate care you put into making memories meaningful, ma princesse.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-260",
+      "number": 260,
+      "text": "I treasure the delicate care you put into making memories meaningful, ma princesse.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-261",
+      "number": 261,
+      "text": "There is pure magic in the delicate care you put into making memories meaningful, ma princesse.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-262",
+      "number": 262,
+      "text": "My favorite comfort is the delicate care you put into making memories meaningful, ma princesse.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-263",
+      "number": 263,
+      "text": "You shine brightest in the delicate care you put into making memories meaningful, ma princesse.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-264",
+      "number": 264,
+      "text": "I keep forever in mind the delicate care you put into making memories meaningful, ma princesse.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-265",
+      "number": 265,
+      "text": "So much beauty lives in the delicate care you put into making memories meaningful, ma princesse.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-266",
+      "number": 266,
+      "text": "Because of how comforting it feels to share both big dreams and quiet thoughts with you every single day without exception.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-267",
+      "number": 267,
+      "text": "I adore how comforting it feels to share both big dreams and quiet thoughts with you every single day without exception.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-268",
+      "number": 268,
+      "text": "My heart smiles at how comforting it feels to share both big dreams and quiet thoughts with you every single day without exception.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-269",
+      "number": 269,
+      "text": "I cherish how comforting it feels to share both big dreams and quiet thoughts with you every single day without exception.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-270",
+      "number": 270,
+      "text": "I fall a little deeper for how comforting it feels to share both big dreams and quiet thoughts with you every single day without exception.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-271",
+      "number": 271,
+      "text": "I am endlessly grateful for how comforting it feels to share both big dreams and quiet thoughts with you every single day without exception.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-272",
+      "number": 272,
+      "text": "Nothing compares to how comforting it feels to share both big dreams and quiet thoughts with you every single day without exception.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-273",
+      "number": 273,
+      "text": "Every day I notice how comforting it feels to share both big dreams and quiet thoughts with you every single day without exception.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-274",
+      "number": 274,
+      "text": "I love how comforting it feels to share both big dreams and quiet thoughts with you every single day without exception.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-275",
+      "number": 275,
+      "text": "I treasure how comforting it feels to share both big dreams and quiet thoughts with you every single day without exception.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-276",
+      "number": 276,
+      "text": "There is pure magic in how comforting it feels to share both big dreams and quiet thoughts with you every single day without exception.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-277",
+      "number": 277,
+      "text": "My favorite comfort is how comforting it feels to share both big dreams and quiet thoughts with you every single day without exception.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-278",
+      "number": 278,
+      "text": "You shine brightest in how comforting it feels to share both big dreams and quiet thoughts with you every single day without exception.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-279",
+      "number": 279,
+      "text": "I keep forever in mind how comforting it feels to share both big dreams and quiet thoughts with you every single day without exception.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-280",
+      "number": 280,
+      "text": "So much beauty lives in how comforting it feels to share both big dreams and quiet thoughts with you every single day without exception.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-281",
+      "number": 281,
+      "text": "Because of your unshakable warmth even when the weather outside feels cold every single day without exception.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-282",
+      "number": 282,
+      "text": "I adore your unshakable warmth even when the weather outside feels cold every single day without exception.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-283",
+      "number": 283,
+      "text": "My heart smiles at your unshakable warmth even when the weather outside feels cold every single day without exception.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-284",
+      "number": 284,
+      "text": "I cherish your unshakable warmth even when the weather outside feels cold every single day without exception.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-285",
+      "number": 285,
+      "text": "I fall a little deeper for your unshakable warmth even when the weather outside feels cold every single day without exception.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-286",
+      "number": 286,
+      "text": "I am endlessly grateful for your unshakable warmth even when the weather outside feels cold every single day without exception.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-287",
+      "number": 287,
+      "text": "Nothing compares to your unshakable warmth even when the weather outside feels cold every single day without exception.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-288",
+      "number": 288,
+      "text": "Every day I notice your unshakable warmth even when the weather outside feels cold every single day without exception.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-289",
+      "number": 289,
+      "text": "I love your unshakable warmth even when the weather outside feels cold every single day without exception.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-290",
+      "number": 290,
+      "text": "I treasure your unshakable warmth even when the weather outside feels cold every single day without exception.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-291",
+      "number": 291,
+      "text": "There is pure magic in your unshakable warmth even when the weather outside feels cold every single day without exception.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-292",
+      "number": 292,
+      "text": "My favorite comfort is your unshakable warmth even when the weather outside feels cold every single day without exception.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-293",
+      "number": 293,
+      "text": "You shine brightest in your unshakable warmth even when the weather outside feels cold every single day without exception.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-294",
+      "number": 294,
+      "text": "I keep forever in mind your unshakable warmth even when the weather outside feels cold every single day without exception.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-295",
+      "number": 295,
+      "text": "So much beauty lives in your unshakable warmth even when the weather outside feels cold every single day without exception.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-296",
+      "number": 296,
+      "text": "Because of the way you make me want to become a gentler, better person every day, pour toujours.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-297",
+      "number": 297,
+      "text": "I adore the way you make me want to become a gentler, better person every day, pour toujours.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-298",
+      "number": 298,
+      "text": "My heart smiles at the way you make me want to become a gentler, better person every day, pour toujours.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-299",
+      "number": 299,
+      "text": "I cherish the way you make me want to become a gentler, better person every day, pour toujours.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-300",
+      "number": 300,
+      "text": "I fall a little deeper for the way you make me want to become a gentler, better person every day, pour toujours.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-301",
+      "number": 301,
+      "text": "I am endlessly grateful for the way you make me want to become a gentler, better person every day, pour toujours.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-302",
+      "number": 302,
+      "text": "Nothing compares to the way you make me want to become a gentler, better person every day, pour toujours.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-303",
+      "number": 303,
+      "text": "Every day I notice the way you make me want to become a gentler, better person every day, pour toujours.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-304",
+      "number": 304,
+      "text": "I love the way you make me want to become a gentler, better person every day, pour toujours.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-305",
+      "number": 305,
+      "text": "I treasure the way you make me want to become a gentler, better person every day, pour toujours.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-306",
+      "number": 306,
+      "text": "There is pure magic in the way you make me want to become a gentler, better person every day, pour toujours.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-307",
+      "number": 307,
+      "text": "My favorite comfort is the way you make me want to become a gentler, better person every day, pour toujours.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-308",
+      "number": 308,
+      "text": "You shine brightest in the way you make me want to become a gentler, better person every day, pour toujours.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-309",
+      "number": 309,
+      "text": "I keep forever in mind the way you make me want to become a gentler, better person every day, pour toujours.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-310",
+      "number": 310,
+      "text": "So much beauty lives in the way you make me want to become a gentler, better person every day, pour toujours.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-311",
+      "number": 311,
+      "text": "Because of how precious every minute feels when we are talking late at night, pour toujours.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-312",
+      "number": 312,
+      "text": "I adore how precious every minute feels when we are talking late at night, pour toujours.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-313",
+      "number": 313,
+      "text": "My heart smiles at how precious every minute feels when we are talking late at night, pour toujours.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-314",
+      "number": 314,
+      "text": "I cherish how precious every minute feels when we are talking late at night, pour toujours.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-315",
+      "number": 315,
+      "text": "I fall a little deeper for how precious every minute feels when we are talking late at night, pour toujours.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-316",
+      "number": 316,
+      "text": "I am endlessly grateful for how precious every minute feels when we are talking late at night, pour toujours.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-317",
+      "number": 317,
+      "text": "Nothing compares to how precious every minute feels when we are talking late at night, pour toujours.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-318",
+      "number": 318,
+      "text": "Every day I notice how precious every minute feels when we are talking late at night, pour toujours.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-319",
+      "number": 319,
+      "text": "I love how precious every minute feels when we are talking late at night, pour toujours.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-320",
+      "number": 320,
+      "text": "I treasure how precious every minute feels when we are talking late at night, pour toujours.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-321",
+      "number": 321,
+      "text": "There is pure magic in how precious every minute feels when we are talking late at night, pour toujours.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-322",
+      "number": 322,
+      "text": "My favorite comfort is how precious every minute feels when we are talking late at night, pour toujours.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-323",
+      "number": 323,
+      "text": "You shine brightest in how precious every minute feels when we are talking late at night, pour toujours.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-324",
+      "number": 324,
+      "text": "I keep forever in mind how precious every minute feels when we are talking late at night, pour toujours.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-325",
+      "number": 325,
+      "text": "So much beauty lives in how precious every minute feels when we are talking late at night, pour toujours.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-326",
+      "number": 326,
+      "text": "Because of your soft-hearted compassion for every creature and small joy — a blessing I thank Allah for every day.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-327",
+      "number": 327,
+      "text": "I adore your soft-hearted compassion for every creature and small joy — a blessing I thank Allah for every day.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-328",
+      "number": 328,
+      "text": "My heart smiles at your soft-hearted compassion for every creature and small joy — a blessing I thank Allah for every day.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-329",
+      "number": 329,
+      "text": "I cherish your soft-hearted compassion for every creature and small joy — a blessing I thank Allah for every day.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-330",
+      "number": 330,
+      "text": "I fall a little deeper for your soft-hearted compassion for every creature and small joy — a blessing I thank Allah for every day.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-331",
+      "number": 331,
+      "text": "I am endlessly grateful for your soft-hearted compassion for every creature and small joy — a blessing I thank Allah for every day.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-332",
+      "number": 332,
+      "text": "Nothing compares to your soft-hearted compassion for every creature and small joy — a blessing I thank Allah for every day.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-333",
+      "number": 333,
+      "text": "Every day I notice your soft-hearted compassion for every creature and small joy — a blessing I thank Allah for every day.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-334",
+      "number": 334,
+      "text": "I love your soft-hearted compassion for every creature and small joy — a blessing I thank Allah for every day.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-335",
+      "number": 335,
+      "text": "I treasure your soft-hearted compassion for every creature and small joy — a blessing I thank Allah for every day.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-336",
+      "number": 336,
+      "text": "There is pure magic in your soft-hearted compassion for every creature and small joy — a blessing I thank Allah for every day.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-337",
+      "number": 337,
+      "text": "My favorite comfort is your soft-hearted compassion for every creature and small joy — a blessing I thank Allah for every day.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-338",
+      "number": 338,
+      "text": "You shine brightest in your soft-hearted compassion for every creature and small joy — a blessing I thank Allah for every day.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-339",
+      "number": 339,
+      "text": "I keep forever in mind your soft-hearted compassion for every creature and small joy — a blessing I thank Allah for every day.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-340",
+      "number": 340,
+      "text": "So much beauty lives in your soft-hearted compassion for every creature and small joy — a blessing I thank Allah for every day.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-341",
+      "number": 341,
+      "text": "Because of the sweet rhythm of your laughter that stays with me all week — a blessing I thank Allah for every day.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-342",
+      "number": 342,
+      "text": "I adore the sweet rhythm of your laughter that stays with me all week — a blessing I thank Allah for every day.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-343",
+      "number": 343,
+      "text": "My heart smiles at the sweet rhythm of your laughter that stays with me all week — a blessing I thank Allah for every day.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-344",
+      "number": 344,
+      "text": "I cherish the sweet rhythm of your laughter that stays with me all week — a blessing I thank Allah for every day.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-345",
+      "number": 345,
+      "text": "I fall a little deeper for the sweet rhythm of your laughter that stays with me all week — a blessing I thank Allah for every day.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-346",
+      "number": 346,
+      "text": "I am endlessly grateful for the sweet rhythm of your laughter that stays with me all week — a blessing I thank Allah for every day.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-347",
+      "number": 347,
+      "text": "Nothing compares to the sweet rhythm of your laughter that stays with me all week — a blessing I thank Allah for every day.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-348",
+      "number": 348,
+      "text": "Every day I notice the sweet rhythm of your laughter that stays with me all week — a blessing I thank Allah for every day.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-349",
+      "number": 349,
+      "text": "I love the sweet rhythm of your laughter that stays with me all week — a blessing I thank Allah for every day.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-350",
+      "number": 350,
+      "text": "I treasure the sweet rhythm of your laughter that stays with me all week — a blessing I thank Allah for every day.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-351",
+      "number": 351,
+      "text": "There is pure magic in the sweet rhythm of your laughter that stays with me all week — a blessing I thank Allah for every day.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-352",
+      "number": 352,
+      "text": "My favorite comfort is the sweet rhythm of your laughter that stays with me all week — a blessing I thank Allah for every day.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-353",
+      "number": 353,
+      "text": "You shine brightest in the sweet rhythm of your laughter that stays with me all week — a blessing I thank Allah for every day.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-354",
+      "number": 354,
+      "text": "I keep forever in mind the sweet rhythm of your laughter that stays with me all week — a blessing I thank Allah for every day.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-355",
+      "number": 355,
+      "text": "So much beauty lives in the sweet rhythm of your laughter that stays with me all week — a blessing I thank Allah for every day.",
+      "frenchTag": "Ma belle · My beautiful"
+    },
+    {
+      "id": "reason-356",
+      "number": 356,
+      "text": "Because of your radiant soul that outshines every star in our little universe — my favorite part of this fairytale.",
+      "frenchTag": "Mon trésor · My treasure"
+    },
+    {
+      "id": "reason-357",
+      "number": 357,
+      "text": "I adore your radiant soul that outshines every star in our little universe — my favorite part of this fairytale.",
+      "frenchTag": "Ma douce · My sweet"
+    },
+    {
+      "id": "reason-358",
+      "number": 358,
+      "text": "My heart smiles at your radiant soul that outshines every star in our little universe — my favorite part of this fairytale.",
+      "frenchTag": "Je t'aime · I love you"
+    },
+    {
+      "id": "reason-359",
+      "number": 359,
+      "text": "I cherish your radiant soul that outshines every star in our little universe — my favorite part of this fairytale.",
+      "frenchTag": "Pour toujours · Forever"
+    },
+    {
+      "id": "reason-360",
+      "number": 360,
+      "text": "I fall a little deeper for your radiant soul that outshines every star in our little universe — my favorite part of this fairytale.",
+      "frenchTag": "Mon étoile · My star"
+    },
+    {
+      "id": "reason-361",
+      "number": 361,
+      "text": "I am endlessly grateful for your radiant soul that outshines every star in our little universe — my favorite part of this fairytale.",
+      "frenchTag": "Mon amour · My love"
+    },
+    {
+      "id": "reason-362",
+      "number": 362,
+      "text": "Nothing compares to your radiant soul that outshines every star in our little universe — my favorite part of this fairytale.",
+      "frenchTag": "Ma chérie · My darling"
+    },
+    {
+      "id": "reason-363",
+      "number": 363,
+      "text": "Every day I notice your radiant soul that outshines every star in our little universe — my favorite part of this fairytale.",
+      "frenchTag": "Mon cœur · My heart"
+    },
+    {
+      "id": "reason-364",
+      "number": 364,
+      "text": "I love your radiant soul that outshines every star in our little universe — my favorite part of this fairytale.",
+      "frenchTag": "Ma princesse · My princess"
+    },
+    {
+      "id": "reason-365",
+      "number": 365,
+      "text": "I treasure your radiant soul that outshines every star in our little universe — my favorite part of this fairytale.",
+      "frenchTag": "Ma belle · My beautiful"
+    }
+  ],
+  "futureLetter": {
+    "title": "A Letter From Our Future",
+    "subtitle": "Written for all the quiet, sunlit years still waiting for us",
+    "salutation": "Dearest Zarnish (Ma douce · Pour toujours),",
+    "paragraphs": [
+      "Close your eyes for a moment and picture us years from now—sitting together over warm cups of tea after a full, peaceful day, smiling at how far our story has carried us.",
+      "I pray our future is built slowly and gently: rooted in kindness during busy seasons, deep respect in every conversation, patience when life feels uncertain, and laughter over the smallest everyday things.",
+      "I want to cheer for every dream you carry, protect your peace whenever the world feels heavy, and keep building beautiful memories—big adventures and quiet Sunday mornings alike.",
+      "Thank you for walking toward tomorrow with me, My CUTU. Whatever awaits us ahead, my hand and my heart remain gratefully yours."
+    ],
+    "signature": "With endless love and hope — Je t'aime, Mon trésor",
+    "postscript": "P.S. Save this page for every future anniversary we celebrate together."
+  },
+  "duaSection": {
+    "title": "A Little Dua for Us",
+    "subtitle": "Quiet prayers from the heart for peace, barakah, and light together",
+    "openingPhrase": "Ya Allah, You know every silent hope inside our hearts...",
+    "prayers": [
+      "Ya Allah, bless Zarnish with lasting happiness, gentle peace of heart, vibrant health, and comfort in every step she takes.",
+      "Ya Allah, place barakah, warmth, and tranquility between us, and guide us always toward what is good, noble, and pleasing to You.",
+      "Grant us hearts filled with kindness, patience, gratitude, and mutual respect—so we may become a source of serenity and goodness for one another.",
+      "Protect our bond from hardship, brighten our future with righteous joy, and write for us a life rich with love, harmony, and Your endless mercy. Ameen."
+    ],
+    "closingAmeen": "Ameen · May every gentle prayer rise with light"
+  },
+  "photoBoothConfig": {
+    "title": "Cutu’s Fairytale Photo Booth",
+    "subtitle": "Upload any snapshot from your phone, wrap it in ivory, lavender, or blush pink frames, decorate with stickers, and download your keepsake.",
+    "defaultCaption": "My CUTU · Mon amour 💜",
+    "stickers": [
+      {
+        "id": "stk-heart-pink",
+        "label": "Blush Heart",
+        "icon": "heart",
+        "color": "#E89AB8"
+      },
+      {
+        "id": "stk-heart-lav",
+        "label": "Lavender Heart",
+        "icon": "heart",
+        "color": "#9D81C4"
+      },
+      {
+        "id": "stk-sparkle",
+        "label": "Star Sparkle",
+        "icon": "sparkle",
+        "color": "#D6A44B"
+      },
+      {
+        "id": "stk-blossom",
+        "label": "Blossom Petal",
+        "icon": "flower",
+        "color": "#DDA8BE"
+      },
+      {
+        "id": "stk-crown",
+        "label": "Princesse Crown",
+        "icon": "crown",
+        "color": "#80669F"
+      },
+      {
+        "id": "stk-cutu",
+        "label": "My CUTU",
+        "icon": "text",
+        "text": "My CUTU",
+        "color": "#80669F"
+      },
+      {
+        "id": "stk-amour",
+        "label": "Mon amour",
+        "icon": "text",
+        "text": "Mon amour",
+        "color": "#9C5C78"
+      },
+      {
+        "id": "stk-jetaime",
+        "label": "Je t'aime",
+        "icon": "text",
+        "text": "Je t'aime",
+        "color": "#6C528D"
+      }
+    ]
+  },
+  "updatedAt": "2026-12-18T06:30:55.388Z"
+}

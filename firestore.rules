@@ -1,0 +1,763 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // -------------------------------------------------------------------------
+    // Global Safety Net (Default Deny)
+    // -------------------------------------------------------------------------
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // -------------------------------------------------------------------------
+    // Global Hardened Primitives
+    // -------------------------------------------------------------------------
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isValidDateKey(key) {
+      return key is string && key.size() == 10 && key.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isEmailVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(uid) {
+      return isEmailVerified() && request.auth.uid == uid;
+    }
+
+    function isAdmin() {
+      return isEmailVerified() && (
+        request.auth.token.email == 'zaraansari07uiy@gmail.com' ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    function isAuthorizedZarnish() {
+      return isEmailVerified() && !isAdmin() && (
+        exists(/databases/$(database)/documents/space_members/$(request.auth.uid)) ||
+        (
+          exists(/databases/$(database)/documents/partner_lock/zarnish) &&
+          get(/databases/$(database)/documents/partner_lock/zarnish).data.uid == request.auth.uid
+        )
+      );
+    }
+
+    function isValidMemoryUrl(url) {
+      return url is string &&
+        url.size() >= 5 &&
+        url.size() <= 1000 && (
+          url.matches('^https://.+$') ||
+          url.matches('^/uploads/[a-zA-Z0-9_\\-]+\\.(jpg|jpeg|png|webp)$') ||
+          url.matches('^/src/assets/images/[a-zA-Z0-9_\\-]+\\.(jpg|jpeg|png|webp)$')
+        );
+    }
+
+    // -------------------------------------------------------------------------
+    // Validation Blueprints
+    // -------------------------------------------------------------------------
+    function isValidUserProfile(data, userId) {
+      return data.keys().hasAll(['uid', 'displayName', 'role', 'createdAt', 'lastLoginAt']) &&
+        data.keys().hasOnly(['uid', 'displayName', 'role', 'createdAt', 'lastLoginAt']) &&
+        data.uid is string &&
+        isValidId(data.uid) &&
+        data.uid == userId &&
+        data.displayName is string &&
+        data.displayName.size() >= 1 &&
+        data.displayName.size() <= 80 &&
+        data.role in ['owner', 'zarnish'] &&
+        data.createdAt is timestamp &&
+        data.lastLoginAt is timestamp;
+    }
+
+    function isValidAdminRecord(data) {
+      return data.keys().hasAll(['email', 'createdAt']) &&
+        data.keys().hasOnly(['email', 'createdAt']) &&
+        data.email is string &&
+        data.email.size() >= 5 &&
+        data.email.size() <= 120 &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidSpaceMember(data, memberUid) {
+      return data.keys().hasAll(['uid', 'label', 'addedByUid', 'createdAt']) &&
+        data.keys().hasOnly(['uid', 'label', 'addedByUid', 'createdAt']) &&
+        data.uid is string &&
+        isValidId(data.uid) &&
+        data.uid == memberUid &&
+        data.label is string &&
+        data.label.size() >= 1 &&
+        data.label.size() <= 60 &&
+        data.addedByUid is string &&
+        isValidId(data.addedByUid) &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidPartnerLock(data) {
+      return data.keys().hasAll([
+          'uid',
+          'displayName',
+          'allowedEmail',
+          'status',
+          'joinedAt',
+          'lastLoginAt'
+        ]) &&
+        data.keys().hasOnly([
+          'uid',
+          'displayName',
+          'allowedEmail',
+          'status',
+          'joinedAt',
+          'lastLoginAt'
+        ]) &&
+        data.uid is string &&
+        isValidId(data.uid) &&
+        data.displayName is string &&
+        data.displayName.size() >= 1 &&
+        data.displayName.size() <= 80 &&
+        data.allowedEmail is string &&
+        data.allowedEmail.size() >= 0 &&
+        data.allowedEmail.size() <= 120 &&
+        data.status in ['joined', 'invited'] &&
+        data.joinedAt is timestamp &&
+        data.lastLoginAt is timestamp;
+    }
+
+    function isValidUniverseContent(data) {
+      return data.keys().hasAll(['kind', 'updatedAt']) &&
+        data.keys().hasOnly(['kind', 'payload', 'items', 'updatedAt']) &&
+        data.kind in ['config', 'letter', 'timeline', 'dailySurprises', 'coupons'] &&
+        (!('payload' in data) || data.payload is map) &&
+        (!('items' in data) || (data.items is list && data.items.size() <= 60)) &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidPublicWish(data) {
+      return data.keys().hasAll([
+          'text',
+          'category',
+          'starTone',
+          'status',
+          'authorUid',
+          'authorName',
+          'createdAt'
+        ]) &&
+        data.keys().hasOnly([
+          'text',
+          'category',
+          'starTone',
+          'status',
+          'authorUid',
+          'authorName',
+          'createdAt'
+        ]) &&
+        data.text is string &&
+        data.text.size() >= 1 &&
+        data.text.size() <= 500 &&
+        data.category in ['love', 'future', 'date', 'dream', 'self', 'surprise'] &&
+        data.starTone in ['lavender', 'blush', 'ivory'] &&
+        data.status in ['received', 'granted'] &&
+        data.authorUid is string &&
+        isValidId(data.authorUid) &&
+        data.authorName is string &&
+        data.authorName.size() >= 1 &&
+        data.authorName.size() <= 80 &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidCouponRedemption(data) {
+      return data.keys().hasAll([
+          'couponId',
+          'couponTitle',
+          'note',
+          'status',
+          'redeemedByUid',
+          'redeemedByName',
+          'createdAt'
+        ]) &&
+        data.keys().hasOnly([
+          'couponId',
+          'couponTitle',
+          'note',
+          'status',
+          'redeemedByUid',
+          'redeemedByName',
+          'createdAt'
+        ]) &&
+        data.couponId is string &&
+        isValidId(data.couponId) &&
+        data.couponId.size() <= 64 &&
+        data.couponTitle is string &&
+        data.couponTitle.size() >= 1 &&
+        data.couponTitle.size() <= 120 &&
+        data.note is string &&
+        data.note.size() >= 0 &&
+        data.note.size() <= 300 &&
+        data.status in ['redeemed', 'fulfilled'] &&
+        data.redeemedByUid is string &&
+        isValidId(data.redeemedByUid) &&
+        data.redeemedByName is string &&
+        data.redeemedByName.size() >= 1 &&
+        data.redeemedByName.size() <= 80 &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidBucketItem(data) {
+      return data.keys().hasAll(['title', 'category', 'completed', 'addedBy', 'createdAt', 'updatedAt']) &&
+        data.keys().hasOnly(['title', 'category', 'completed', 'addedBy', 'completedAt', 'createdAt', 'updatedAt']) &&
+        data.title is string &&
+        data.title.size() >= 1 &&
+        data.title.size() <= 140 &&
+        data.category in ['romance', 'travel', 'memories', 'milestone', 'everyday'] &&
+        data.completed is bool &&
+        data.addedBy in ['zarnish', 'owner'] &&
+        (!('completedAt' in data) || data.completedAt == null || data.completedAt is timestamp) &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidDailyPick(data, dateKey) {
+      return data.keys().hasAll(['dateKey', 'surpriseId', 'opened', 'createdAt', 'updatedAt']) &&
+        data.keys().hasOnly(['dateKey', 'surpriseId', 'opened', 'createdAt', 'updatedAt']) &&
+        data.dateKey is string &&
+        isValidDateKey(data.dateKey) &&
+        data.dateKey == dateKey &&
+        data.surpriseId is string &&
+        isValidId(data.surpriseId) &&
+        data.surpriseId.size() <= 64 &&
+        data.opened is bool &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidSurpriseFavourite(data, surpriseId) {
+      return data.keys().hasAll(['surpriseId', 'title', 'message', 'createdAt']) &&
+        data.keys().hasOnly(['surpriseId', 'title', 'message', 'createdAt']) &&
+        data.surpriseId is string &&
+        isValidId(data.surpriseId) &&
+        data.surpriseId == surpriseId &&
+        data.surpriseId.size() <= 64 &&
+        data.title is string &&
+        data.title.size() >= 1 &&
+        data.title.size() <= 120 &&
+        data.message is string &&
+        data.message.size() >= 1 &&
+        data.message.size() <= 500 &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidMemoryItem(data) {
+      return data.keys().hasAll([
+          'url',
+          'title',
+          'caption',
+          'description',
+          'storageProvider',
+          'uploadedByUid',
+          'createdAt',
+          'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'url',
+          'title',
+          'caption',
+          'description',
+          'dateLabel',
+          'storagePath',
+          'storageProvider',
+          'uploadedByUid',
+          'createdAt',
+          'updatedAt'
+        ]) &&
+        isValidMemoryUrl(data.url) &&
+        data.title is string &&
+        data.title.size() >= 1 &&
+        data.title.size() <= 80 &&
+        data.caption is string &&
+        data.caption.size() >= 0 &&
+        data.caption.size() <= 180 &&
+        data.description is string &&
+        data.description.size() >= 0 &&
+        data.description.size() <= 500 &&
+        (!('dateLabel' in data) || (data.dateLabel is string && data.dateLabel.size() <= 40)) &&
+        (!('storagePath' in data) || (data.storagePath is string && data.storagePath.size() <= 300)) &&
+        data.storageProvider in ['firebase', 'server', 'seed'] &&
+        data.uploadedByUid is string &&
+        isValidId(data.uploadedByUid) &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidActivityLog(data) {
+      return data.keys().hasAll(['type', 'summary', 'actorName', 'createdAt']) &&
+        data.keys().hasOnly(['type', 'summary', 'actorName', 'createdAt']) &&
+        data.type in ['wish', 'coupon', 'bucket', 'memory', 'surprise', 'content'] &&
+        data.summary is string &&
+        data.summary.size() >= 1 &&
+        data.summary.size() <= 200 &&
+        data.actorName is string &&
+        data.actorName.size() >= 1 &&
+        data.actorName.size() <= 80 &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidSecretSpacePhoto(data) {
+      return data.keys().hasAll([
+          'authorUid',
+          'authorRole',
+          'storagePath',
+          'downloadUrl',
+          'caption',
+          'readByOwner',
+          'createdAt'
+        ]) &&
+        data.keys().hasOnly([
+          'authorUid',
+          'authorRole',
+          'storagePath',
+          'downloadUrl',
+          'caption',
+          'readByOwner',
+          'createdAt'
+        ]) &&
+        data.authorUid is string &&
+        isValidId(data.authorUid) &&
+        data.authorRole in ['zarnish', 'owner'] &&
+        data.storagePath is string &&
+        data.storagePath.size() >= 5 &&
+        data.storagePath.size() <= 300 &&
+        data.storagePath.matches('^secret_space/[a-zA-Z0-9_\\-]+/.+$') &&
+        data.downloadUrl is string &&
+        data.downloadUrl.size() >= 10 &&
+        data.downloadUrl.size() <= 1000 &&
+        data.downloadUrl.matches('^https://.+$') &&
+        data.caption is string &&
+        data.caption.size() >= 0 &&
+        data.caption.size() <= 160 &&
+        data.readByOwner is bool &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidSecretSpaceWish(data) {
+      return data.keys().hasAll([
+          'authorUid',
+          'text',
+          'visibility',
+          'starTone',
+          'readByOwner',
+          'createdAt'
+        ]) &&
+        data.keys().hasOnly([
+          'authorUid',
+          'text',
+          'visibility',
+          'starTone',
+          'readByOwner',
+          'createdAt'
+        ]) &&
+        data.authorUid is string &&
+        isValidId(data.authorUid) &&
+        data.text is string &&
+        data.text.size() >= 1 &&
+        data.text.size() <= 350 &&
+        data.visibility in ['private', 'shared'] &&
+        data.starTone in ['lavender', 'blush', 'ivory'] &&
+        data.readByOwner is bool &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidSecretSpaceNote(data) {
+      return data.keys().hasAll([
+          'authorUid',
+          'authorRole',
+          'recipientUid',
+          'title',
+          'text',
+          'readByOwner',
+          'createdAt'
+        ]) &&
+        data.keys().hasOnly([
+          'authorUid',
+          'authorRole',
+          'recipientUid',
+          'title',
+          'text',
+          'readByOwner',
+          'createdAt'
+        ]) &&
+        data.authorUid is string &&
+        isValidId(data.authorUid) &&
+        data.authorRole in ['zarnish', 'owner'] &&
+        data.recipientUid is string &&
+        isValidId(data.recipientUid) &&
+        data.title is string &&
+        data.title.size() >= 1 &&
+        data.title.size() <= 90 &&
+        data.text is string &&
+        data.text.size() >= 1 &&
+        data.text.size() <= 800 &&
+        data.readByOwner is bool &&
+        data.createdAt is timestamp;
+    }
+
+    // -------------------------------------------------------------------------
+    // Authenticated User Profiles (PII-isolated, anti-role-escalation)
+    // -------------------------------------------------------------------------
+    match /users/{userId} {
+      allow get: if isValidId(userId) && (isOwner(userId) || isAdmin());
+      allow list: if isAdmin();
+      allow create: if isValidId(userId) &&
+        isOwner(userId) &&
+        isValidUserProfile(incoming(), userId) &&
+        incoming().createdAt == request.time &&
+        incoming().lastLoginAt == request.time && (
+          (isAdmin() && incoming().role == 'owner') ||
+          (!isAdmin() && incoming().role == 'zarnish')
+        );
+      allow update: if isValidId(userId) &&
+        isOwner(userId) &&
+        isValidUserProfile(incoming(), userId) &&
+        incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'lastLoginAt']) &&
+        incoming().uid == existing().uid &&
+        incoming().role == existing().role &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().lastLoginAt == request.time;
+      allow delete: if isValidId(userId) && isAdmin();
+    }
+
+    // -------------------------------------------------------------------------
+    // Public Romantic Universe Collections
+    // -------------------------------------------------------------------------
+    match /universe_content/{docId} {
+      allow get: if isValidId(docId) && docId in ['config', 'letter', 'timeline', 'dailySurprises', 'coupons'];
+      allow list: if existing().kind in ['config', 'letter', 'timeline', 'dailySurprises', 'coupons'];
+      allow create: if isAdmin() &&
+        isValidId(docId) &&
+        docId in ['config', 'letter', 'timeline', 'dailySurprises', 'coupons'] &&
+        isValidUniverseContent(incoming()) &&
+        incoming().updatedAt == request.time;
+      allow update: if isAdmin() &&
+        isValidId(docId) &&
+        docId in ['config', 'letter', 'timeline', 'dailySurprises', 'coupons'] &&
+        isValidUniverseContent(incoming()) &&
+        incoming().updatedAt == request.time &&
+        incoming().diff(existing()).affectedKeys().hasOnly(['payload', 'items', 'updatedAt']);
+      allow delete: if isAdmin() && isValidId(docId);
+    }
+
+    match /public_wishes/{wishId} {
+      // Strictly owner admin OR the authenticated author (guests cannot list other guests' wishes)
+      allow get: if isValidId(wishId) && (
+        isAdmin() ||
+        (isEmailVerified() && existing().authorUid == request.auth.uid)
+      );
+      allow list: if isAdmin() || (
+        isEmailVerified() && existing().authorUid == request.auth.uid
+      );
+      allow create: if isValidId(wishId) &&
+        isValidPublicWish(incoming()) &&
+        incoming().status == 'received' &&
+        incoming().createdAt == request.time && (
+          (isEmailVerified() && incoming().authorUid == request.auth.uid) ||
+          (!isSignedIn() && incoming().authorUid == 'guest')
+        );
+      allow update: if isAdmin() &&
+        isValidId(wishId) &&
+        isValidPublicWish(incoming()) &&
+        incoming().diff(existing()).affectedKeys().hasOnly(['status']) &&
+        incoming().authorUid == existing().authorUid &&
+        incoming().createdAt == existing().createdAt;
+      allow delete: if isValidId(wishId) && isAdmin();
+    }
+
+    match /coupon_redemptions/{redemptionId} {
+      // Document ID MUST match couponId so Firestore prevents duplicate redemption atomically
+      allow get: if isValidId(redemptionId);
+      allow list: if existing().status in ['redeemed', 'fulfilled'];
+      allow create: if isValidId(redemptionId) &&
+        isValidCouponRedemption(incoming()) &&
+        redemptionId == incoming().couponId &&
+        incoming().status == 'redeemed' &&
+        incoming().createdAt == request.time && (
+          (isEmailVerified() && incoming().redeemedByUid == request.auth.uid) ||
+          (!isSignedIn() && incoming().redeemedByUid == 'guest')
+        );
+      // Only owner admin can mark fulfilled or manually restore (delete) a redeemed coupon
+      allow update: if isAdmin() &&
+        isValidId(redemptionId) &&
+        isValidCouponRedemption(incoming()) &&
+        incoming().diff(existing()).affectedKeys().hasOnly(['status']) &&
+        incoming().couponId == existing().couponId &&
+        incoming().createdAt == existing().createdAt;
+      allow delete: if isValidId(redemptionId) && isAdmin();
+    }
+
+    match /bucket_list/{itemId} {
+      allow get: if isValidId(itemId);
+      allow list: if existing().category in ['romance', 'travel', 'memories', 'milestone', 'everyday'];
+      allow create: if isValidId(itemId) &&
+        isValidBucketItem(incoming()) &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time;
+      allow update: if isValidId(itemId) &&
+        isValidBucketItem(incoming()) &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time && (
+          isAdmin() ||
+          incoming().diff(existing()).affectedKeys().hasOnly(['completed', 'completedAt', 'updatedAt'])
+        );
+      allow delete: if isValidId(itemId) && isAdmin();
+    }
+
+    match /daily_picks/{dateKey} {
+      // One locked surprise per Asia/Kolkata YYYY-MM-DD calendar date
+      allow get: if isValidDateKey(dateKey);
+      allow list: if existing().opened in [true, false];
+      allow create: if isValidDateKey(dateKey) &&
+        isValidDailyPick(incoming(), dateKey) &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time;
+      allow update: if isValidDateKey(dateKey) &&
+        isValidDailyPick(incoming(), dateKey) &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().surpriseId == existing().surpriseId &&
+        incoming().updatedAt == request.time && (
+          isAdmin() ||
+          (
+            incoming().diff(existing()).affectedKeys().hasOnly(['opened', 'updatedAt']) &&
+            incoming().opened == true
+          )
+        );
+      allow delete: if isValidDateKey(dateKey) && isAdmin();
+    }
+
+    match /surprise_favourites/{surpriseId} {
+      allow get: if isValidId(surpriseId);
+      allow list: if existing().surpriseId is string;
+      allow create: if isValidId(surpriseId) &&
+        isValidSurpriseFavourite(incoming(), surpriseId) &&
+        incoming().createdAt == request.time;
+      allow update: if false;
+      allow delete: if isValidId(surpriseId);
+    }
+
+    match /memories/{memoryId} {
+      allow get: if isValidId(memoryId);
+      allow list: if existing().storageProvider in ['firebase', 'server', 'seed'];
+      allow create: if isValidId(memoryId) &&
+        isValidMemoryItem(incoming()) &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time && (
+          (isEmailVerified() && incoming().uploadedByUid == request.auth.uid) ||
+          (!isSignedIn() && incoming().uploadedByUid == 'guest')
+        );
+      allow update: if isValidId(memoryId) &&
+        isValidMemoryItem(incoming()) &&
+        incoming().url == existing().url &&
+        incoming().uploadedByUid == existing().uploadedByUid &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time && (
+          isAdmin() ||
+          incoming().diff(existing()).affectedKeys().hasOnly(['title', 'caption', 'description', 'dateLabel', 'updatedAt'])
+        );
+      allow delete: if isValidId(memoryId) && (
+        isAdmin() ||
+        (isEmailVerified() && existing().uploadedByUid == request.auth.uid)
+      );
+    }
+
+    match /activity_logs/{logId} {
+      // Strictly owner-only read/list; append-only event record
+      allow get: if isValidId(logId) && isAdmin();
+      allow list: if isAdmin();
+      allow create: if isValidId(logId) &&
+        isValidActivityLog(incoming()) &&
+        incoming().createdAt == request.time;
+      allow update: if false;
+      allow delete: if isValidId(logId) && isAdmin();
+    }
+
+    // -------------------------------------------------------------------------
+    // Admin & Authenticated Secret Corner Collections
+    // -------------------------------------------------------------------------
+    match /admins/{adminUid} {
+      allow get: if isValidId(adminUid) && (isOwner(adminUid) || isAdmin());
+      allow list: if isAdmin();
+      allow create: if isValidId(adminUid) &&
+        isValidAdminRecord(incoming()) &&
+        isAdmin() &&
+        incoming().createdAt == request.time;
+      allow update: if false;
+      allow delete: if isValidId(adminUid) && isAdmin();
+    }
+
+    match /space_members/{memberUid} {
+      allow get: if isValidId(memberUid) && (isOwner(memberUid) || isAdmin());
+      allow list: if isAdmin();
+      allow create: if isValidId(memberUid) &&
+        isValidSpaceMember(incoming(), memberUid) &&
+        isAdmin() &&
+        incoming().addedByUid == request.auth.uid &&
+        incoming().createdAt == request.time;
+      allow update: if false;
+      allow delete: if isValidId(memberUid) && isAdmin();
+    }
+
+    match /partner_lock/{lockId} {
+      allow get: if isValidId(lockId) &&
+        lockId == 'zarnish' &&
+        isEmailVerified() && (
+          isAdmin() ||
+          resource == null ||
+          existing().uid == request.auth.uid ||
+          (existing().uid == 'pending' && existing().allowedEmail == request.auth.token.email)
+        );
+      allow list: if isAdmin();
+      allow create: if isValidId(lockId) &&
+        lockId == 'zarnish' &&
+        isEmailVerified() &&
+        isValidPartnerLock(incoming()) &&
+        incoming().joinedAt == request.time &&
+        incoming().lastLoginAt == request.time && (
+          isAdmin() ||
+          (
+            !isAdmin() &&
+            incoming().uid == request.auth.uid &&
+            incoming().allowedEmail == '' &&
+            incoming().status == 'joined'
+          )
+        );
+      allow update: if isValidId(lockId) &&
+        lockId == 'zarnish' &&
+        isEmailVerified() &&
+        isValidPartnerLock(incoming()) && (
+          isAdmin() ||
+          (
+            !isAdmin() &&
+            existing().uid == 'pending' &&
+            existing().allowedEmail == request.auth.token.email &&
+            incoming().uid == request.auth.uid &&
+            incoming().status == 'joined' &&
+            incoming().allowedEmail == existing().allowedEmail &&
+            incoming().joinedAt == request.time &&
+            incoming().lastLoginAt == request.time
+          ) ||
+          (
+            !isAdmin() &&
+            existing().uid == request.auth.uid &&
+            incoming().diff(existing()).affectedKeys().hasOnly(['lastLoginAt', 'displayName']) &&
+            incoming().uid == existing().uid &&
+            incoming().allowedEmail == existing().allowedEmail &&
+            incoming().status == existing().status &&
+            incoming().joinedAt == existing().joinedAt &&
+            incoming().lastLoginAt == request.time
+          )
+        );
+      allow delete: if isValidId(lockId) && lockId == 'zarnish' && isAdmin();
+    }
+
+    match /secret_space_photos/{photoId} {
+      allow get: if isValidId(photoId) &&
+        isEmailVerified() && (isAdmin() || isAuthorizedZarnish());
+      allow list: if isEmailVerified() && (isAdmin() || isAuthorizedZarnish());
+      allow create: if isEmailVerified() &&
+        isValidId(photoId) &&
+        isValidSecretSpacePhoto(incoming()) &&
+        incoming().authorUid == request.auth.uid &&
+        incoming().storagePath.matches('^secret_space/' + request.auth.uid + '/.+$') &&
+        incoming().createdAt == request.time && (
+          (isAdmin() && incoming().authorRole == 'owner') ||
+          (isAuthorizedZarnish() && incoming().authorRole == 'zarnish' && incoming().readByOwner == false)
+        );
+      allow update: if isEmailVerified() &&
+        isValidId(photoId) &&
+        isValidSecretSpacePhoto(incoming()) &&
+        isAdmin() &&
+        incoming().diff(existing()).affectedKeys().hasOnly(['readByOwner']) &&
+        incoming().authorUid == existing().authorUid &&
+        incoming().createdAt == existing().createdAt;
+      allow delete: if isEmailVerified() &&
+        isValidId(photoId) && (
+          isAdmin() ||
+          (isAuthorizedZarnish() && existing().authorUid == request.auth.uid)
+        );
+    }
+
+    match /secret_space_wishes/{wishId} {
+      allow get: if isValidId(wishId) &&
+        isEmailVerified() && (
+          (isAuthorizedZarnish() && existing().authorUid == request.auth.uid) ||
+          (isAdmin() && (existing().authorUid == request.auth.uid || existing().visibility == 'shared'))
+        );
+      allow list: if isEmailVerified() && (
+        (isAuthorizedZarnish() && existing().authorUid == request.auth.uid) ||
+        (isAdmin() && existing().visibility == 'shared')
+      );
+      allow create: if isEmailVerified() &&
+        isValidId(wishId) &&
+        isValidSecretSpaceWish(incoming()) &&
+        (isAdmin() || isAuthorizedZarnish()) &&
+        incoming().authorUid == request.auth.uid &&
+        incoming().readByOwner == false &&
+        incoming().createdAt == request.time;
+      allow update: if isEmailVerified() &&
+        isValidId(wishId) &&
+        isValidSecretSpaceWish(incoming()) &&
+        isAdmin() &&
+        existing().visibility == 'shared' &&
+        incoming().diff(existing()).affectedKeys().hasOnly(['readByOwner']) &&
+        incoming().authorUid == existing().authorUid &&
+        incoming().createdAt == existing().createdAt;
+      allow delete: if isValidId(wishId) &&
+        isEmailVerified() && (
+          (isAuthorizedZarnish() && existing().authorUid == request.auth.uid) ||
+          (isAdmin() && existing().visibility == 'shared')
+        );
+    }
+
+    match /secret_space_notes/{noteId} {
+      allow get: if isValidId(noteId) &&
+        isEmailVerified() && (isAdmin() || isAuthorizedZarnish());
+      allow list: if isEmailVerified() && (isAdmin() || isAuthorizedZarnish());
+      allow create: if isEmailVerified() &&
+        isValidId(noteId) &&
+        isValidSecretSpaceNote(incoming()) &&
+        incoming().authorUid == request.auth.uid &&
+        incoming().createdAt == request.time && (
+          (isAdmin() && incoming().authorRole == 'owner') ||
+          (
+            isAuthorizedZarnish() &&
+            incoming().authorRole == 'zarnish' &&
+            incoming().readByOwner == false &&
+            incoming().recipientUid == 'owner'
+          )
+        );
+      allow update: if isEmailVerified() &&
+        isValidId(noteId) &&
+        isValidSecretSpaceNote(incoming()) &&
+        isAdmin() &&
+        incoming().diff(existing()).affectedKeys().hasOnly(['readByOwner']) &&
+        incoming().authorUid == existing().authorUid &&
+        incoming().createdAt == existing().createdAt;
+      allow delete: if isValidId(noteId) &&
+        isEmailVerified() && (
+          isAdmin() ||
+          (isAuthorizedZarnish() && existing().authorUid == request.auth.uid)
+        );
+    }
+  }
+}
